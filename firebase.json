@@ -1,0 +1,7 @@
+{
+  "hosting": {
+    "site": "amstrongus-landing",
+    "public": "public",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
+  }
+}
