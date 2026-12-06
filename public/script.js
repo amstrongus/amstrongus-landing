@@ -60,3 +60,55 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     banner.hidden = false;
   });
 })();
+
+// Career git graph: draw branch lines between commit nodes.
+(function () {
+  const graph = document.getElementById("gitgraph");
+  if (!graph) return;
+  const svg = graph.querySelector(".gg-lines");
+  const NS = "http://www.w3.org/2000/svg";
+  const rows = [...graph.querySelectorAll(".gg-row")];
+  const byId = Object.fromEntries(rows.map(r => [r.dataset.id, r]));
+
+  function center(row) {
+    const node = row.querySelector(".gg-node").getBoundingClientRect();
+    const box = graph.getBoundingClientRect();
+    return { x: node.left - box.left + node.width / 2, y: node.top - box.top + node.height / 2 };
+  }
+
+  function draw() {
+    svg.innerHTML = "";
+    const radius = 14;
+    rows.forEach(child => {
+      const parents = (child.dataset.parents || "").split(" ").filter(Boolean);
+      parents.forEach(pid => {
+        const parent = byId[pid];
+        if (!parent) return;
+        const a = center(parent); // older, lower on the page
+        const b = center(child);  // newer, higher on the page
+        const color = getComputedStyle(Number(child.dataset.lane) < Number(parent.dataset.lane) ? parent : child).getPropertyValue("--c");
+        let d;
+        if (Math.abs(a.x - b.x) < 1) {
+          d = `M${a.x} ${a.y} L${b.x} ${b.y}`;
+        } else if (b.x > a.x) {
+          // branch out: curve right next to the parent, then up the new lane
+          const turn = a.y - 34;
+          d = `M${a.x} ${a.y} C${a.x} ${turn + 10} ${b.x} ${a.y - 4} ${b.x} ${turn} L${b.x} ${b.y}`;
+        } else {
+          // merge: go up the branch lane, then curve into the target near the merge commit
+          const turn = b.y + 34;
+          d = `M${a.x} ${a.y} L${a.x} ${turn} C${a.x} ${b.y + 4} ${b.x} ${turn - 10} ${b.x} ${b.y}`;
+        }
+        const path = document.createElementNS(NS, "path");
+        path.setAttribute("d", d);
+        path.setAttribute("stroke", color.trim());
+        svg.appendChild(path);
+      });
+    });
+  }
+
+  draw();
+  window.addEventListener("resize", () => requestAnimationFrame(draw));
+  if (document.fonts) document.fonts.ready.then(draw);
+  window.addEventListener("load", draw);
+})();
