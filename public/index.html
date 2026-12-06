@@ -28,7 +28,7 @@
   <meta name="twitter:image" content="https://amstrongus.com/images/og-image.jpg" />
 
   <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=20261206" />
+  <link rel="stylesheet" href="styles.css?v=20261206b" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
@@ -208,27 +208,103 @@
 
   <section id="experience" class="section experience-section">
     <div class="container">
-      <p class="section-kicker">Career Journey</p>
+      <p class="section-kicker">Career Journey · git log</p>
       <h2>From software developer to product &amp; technology executive.</h2>
+      <p class="section-sub">20+ years of shipping, one merge at a time. Each role is a release of the AmStrongus platform.</p>
 
-      <ol class="timeline">
-        <li class="t-tech"><span class="t-years">2003–2004</span><span class="t-role">Software Engineer</span><span class="t-co">Network Technologies Polska</span></li>
-        <li class="t-tech"><span class="t-years">2005–2007</span><span class="t-role">I18n Software Engineer (Team Lead)</span><span class="t-co">Symantec</span></li>
-        <li class="t-tech"><span class="t-years">2007–2009</span><span class="t-role">Senior Software Engineer</span><span class="t-co">Marketplanet</span></li>
-        <li class="t-bridge"><span class="t-years">2009–2015</span><span class="t-role">Field IT Program Manager, EMEA</span><span class="t-co">Microsoft</span></li>
-        <li class="t-bridge"><span class="t-years">2015–2017</span><span class="t-role">IT Technology Platform Lead</span><span class="t-co">The Coca-Cola Company</span></li>
-        <li class="t-bridge"><span class="t-years">2017–2019</span><span class="t-role">Head of Software Engineering</span><span class="t-co">Benefit Systems International</span></li>
-        <li class="t-bridge"><span class="t-years">2019–2022</span><span class="t-role">VP of Development, Country Lead, Board Member</span><span class="t-co">Rydoo</span></li>
-        <li class="t-product"><span class="t-years">2022–2023</span><span class="t-role">Group Product Manager</span><span class="t-co">Ignite Procurement</span></li>
-        <li class="t-product"><span class="t-years">2024–2026</span><span class="t-role">Senior Product Manager (Platform / Group Scope)</span><span class="t-co">Equinix</span></li>
-        <li class="t-exec"><span class="t-years">2026–present</span><span class="t-role">Head of Product</span><span class="t-co">Szallas Group</span></li>
-      </ol>
-      <ul class="timeline-legend" aria-label="Career phases">
-        <li class="t-tech">Software engineering</li>
-        <li class="t-bridge">Engineering leadership</li>
-        <li class="t-product">Product management</li>
-        <li class="t-exec">Product &amp; technology executive</li>
-      </ul>
+      <div class="repo" role="region" aria-label="Career history shown as merged pull requests">
+        <div class="repo-head">
+          <span class="repo-name"><span class="repo-owner">danielszychowski</span> / <strong>amstrongus-platform</strong></span>
+          <span class="repo-branch">main</span>
+        </div>
+        <div class="repo-tabs" aria-hidden="true">
+          <span class="repo-tab-open">1 Open</span>
+          <span class="repo-tab-merged">9 Merged</span>
+          <span class="repo-tab-since">since 2003</span>
+        </div>
+        <ol class="pr-list" reversed>
+        <li class="pr pr-open">
+          <span class="pr-icon" aria-hidden="true"></span>
+          <div class="pr-body">
+            <p class="pr-title"><span class="pr-type">feat(executive):</span> Head of Product <span class="pr-at">@ Szallas Group</span></p>
+            <p class="pr-desc">Central product organization of a CEE travel platform across 5 markets.</p>
+            <p class="pr-meta"><span class="pr-num">#10</span> opened 2026 · in progress <span class="pr-state">Open</span><span class="pr-label pr-label-exec">executive</span></p>
+          </div>
+        </li>
+        <li class="pr pr-merged">
+          <span class="pr-icon" aria-hidden="true"></span>
+          <div class="pr-body">
+            <p class="pr-title"><span class="pr-type">feat(product):</span> Senior Product Manager (Platform / Group Scope) <span class="pr-at">@ Equinix</span></p>
+            <p class="pr-desc">DCIM platform for 240+ data centers, AI-enabled product management.</p>
+            <p class="pr-meta"><span class="pr-num">#9</span> merged 2026 · 2024–2026, 3 yrs <span class="pr-state">Merged</span><span class="pr-label pr-label-prod">product</span></p>
+          </div>
+        </li>
+        <li class="pr pr-merged">
+          <span class="pr-icon" aria-hidden="true"></span>
+          <div class="pr-body">
+            <p class="pr-title"><span class="pr-type">feat(product):</span> Group Product Manager <span class="pr-at">@ Ignite Procurement</span></p>
+            <p class="pr-desc">Two new SaaS products, MVPs in 3 months, 2x delivery speed.</p>
+            <p class="pr-meta"><span class="pr-num">#8</span> merged 2023 · 2022–2023, 2 yrs <span class="pr-state">Merged</span><span class="pr-label pr-label-prod">product</span></p>
+          </div>
+        </li>
+        <li class="pr pr-merged">
+          <span class="pr-icon" aria-hidden="true"></span>
+          <div class="pr-body">
+            <p class="pr-title"><span class="pr-type">feat(leadership):</span> VP of Development, Country Lead, Board Member <span class="pr-at">@ Rydoo</span></p>
+            <p class="pr-desc">ARR to €78M, product-led growth, 1M active users, carve-out and sale.</p>
+            <p class="pr-meta"><span class="pr-num">#7</span> merged 2022 · 2019–2022, 3 yrs <span class="pr-state">Merged</span><span class="pr-label pr-label-lead">leadership</span></p>
+          </div>
+        </li>
+        <li class="pr pr-merged">
+          <span class="pr-icon" aria-hidden="true"></span>
+          <div class="pr-body">
+            <p class="pr-title"><span class="pr-type">feat(leadership):</span> Head of Software Engineering <span class="pr-at">@ Benefit Systems International</span></p>
+            <p class="pr-desc">Scaled Multisport to 5 new markets and 1M users, ~95% less downtime.</p>
+            <p class="pr-meta"><span class="pr-num">#6</span> merged 2019 · 2017–2019, 2 yrs <span class="pr-state">Merged</span><span class="pr-label pr-label-lead">leadership</span></p>
+          </div>
+        </li>
+        <li class="pr pr-merged">
+          <span class="pr-icon" aria-hidden="true"></span>
+          <div class="pr-body">
+            <p class="pr-title"><span class="pr-type">feat(leadership):</span> IT Technology Platform Lead <span class="pr-at">@ The Coca-Cola Company</span></p>
+            <p class="pr-desc">Grew the Warsaw IT Center of Excellence by 50+ people, ~€10M cost savings.</p>
+            <p class="pr-meta"><span class="pr-num">#5</span> merged 2017 · 2015–2017, 2 yrs <span class="pr-state">Merged</span><span class="pr-label pr-label-lead">leadership</span></p>
+          </div>
+        </li>
+        <li class="pr pr-merged">
+          <span class="pr-icon" aria-hidden="true"></span>
+          <div class="pr-body">
+            <p class="pr-title"><span class="pr-type">feat(leadership):</span> Field IT Program Manager, EMEA <span class="pr-at">@ Microsoft</span></p>
+            <p class="pr-desc">Delivered two Azure data centers (Amsterdam, Dublin) and 25+ EMEA sites.</p>
+            <p class="pr-meta"><span class="pr-num">#4</span> merged 2015 · 2009–2015, 6 yrs <span class="pr-state">Merged</span><span class="pr-label pr-label-lead">leadership</span></p>
+          </div>
+        </li>
+        <li class="pr pr-merged">
+          <span class="pr-icon" aria-hidden="true"></span>
+          <div class="pr-body">
+            <p class="pr-title"><span class="pr-type">feat(engineering):</span> Senior Software Engineer <span class="pr-at">@ Marketplanet</span></p>
+            <p class="pr-desc">Enterprise procurement systems, backend and frontend.</p>
+            <p class="pr-meta"><span class="pr-num">#3</span> merged 2009 · 2007–2009, 2 yrs <span class="pr-state">Merged</span><span class="pr-label pr-label-eng">engineering</span></p>
+          </div>
+        </li>
+        <li class="pr pr-merged">
+          <span class="pr-icon" aria-hidden="true"></span>
+          <div class="pr-body">
+            <p class="pr-title"><span class="pr-type">feat(engineering):</span> I18n Software Engineer (Team Lead) <span class="pr-at">@ Symantec</span></p>
+            <p class="pr-desc">Led a team of 5 i18n engineers on global security software.</p>
+            <p class="pr-meta"><span class="pr-num">#2</span> merged 2007 · 2005–2007, 2 yrs <span class="pr-state">Merged</span><span class="pr-label pr-label-eng">engineering</span></p>
+          </div>
+        </li>
+        <li class="pr pr-merged">
+          <span class="pr-icon" aria-hidden="true"></span>
+          <div class="pr-body">
+            <p class="pr-title"><span class="pr-type">feat(engineering):</span> Software Engineer <span class="pr-at">@ Network Technologies Polska</span></p>
+            <p class="pr-desc">First production code: software design and product development.</p>
+            <p class="pr-meta"><span class="pr-num">#1</span> merged 2004 · 2003–2004, 1 yr <span class="pr-state">Merged</span><span class="pr-label pr-label-eng">engineering</span></p>
+          </div>
+        </li>
+        </ol>
+      </div>
 
       <h3 class="subhead">Selected impact</h3>
       <div class="cases">
