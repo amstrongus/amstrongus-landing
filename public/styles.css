@@ -236,7 +236,7 @@ h3 { letter-spacing: -.01em; }
 .timeline-legend li::before { content: ""; width: 12px; height: 12px; border-radius: 3px; background: var(--phase); }
 
 .subhead { margin: 64px 0 20px; font-size: 24px; }
-.cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .case {
   background: rgba(255,255,255,.06); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 26px;
