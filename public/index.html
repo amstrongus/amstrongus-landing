@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://amstrongus.com/" />
   <meta property="og:title" content="Daniel Szychowski – Fractional CPTO, CPO &amp; CTO" />
   <meta property="og:description" content="Scale products. Build product organizations. Deliver outcomes. 20+ years in product and technology leadership." />
-  <meta property="og:image" content="https://amstrongus.com/images/og-image.jpg" />
+  <meta property="og:image" content="https://amstrongus.com/images/og-image-2026.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Daniel Szychowski, Product &amp; Technology Leader" />
@@ -25,10 +25,10 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Daniel Szychowski – Fractional CPTO, CPO &amp; CTO" />
   <meta name="twitter:description" content="Scale products. Build product organizations. Deliver outcomes." />
-  <meta name="twitter:image" content="https://amstrongus.com/images/og-image.jpg" />
+  <meta name="twitter:image" content="https://amstrongus.com/images/og-image-2026.jpg" />
 
   <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=20261206" />
+  <link rel="stylesheet" href="styles.css?v=20261206d" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
@@ -44,7 +44,7 @@
         "name": "Daniel Szychowski",
         "jobTitle": "Head of Product",
         "url": "https://amstrongus.com/",
-        "image": "https://amstrongus.com/images/daniel.jpg",
+        "image": "https://amstrongus.com/images/daniel-2026.jpg",
         "email": "mailto:contact@amstrongus.com",
         "sameAs": ["https://www.linkedin.com/in/danielszychowski/"],
         "worksFor": [
@@ -66,7 +66,7 @@
         "name": "AmStrongus",
         "url": "https://amstrongus.com/",
         "logo": "https://amstrongus.com/images/logo-white.png",
-        "image": "https://amstrongus.com/images/og-image.jpg",
+        "image": "https://amstrongus.com/images/og-image-2026.jpg",
         "description": "Fractional CPTO, CPO and CTO services, product strategy, product discovery, AI product strategy and product operating model transformation.",
         "founder": { "@id": "https://amstrongus.com/#daniel" },
         "email": "contact@amstrongus.com",
@@ -124,7 +124,7 @@
         </ul>
       </div>
       <div class="hero-photo">
-        <img src="images/daniel.webp" alt="Daniel Szychowski, Product &amp; Technology Leader" width="249" height="246" fetchpriority="high" />
+        <img src="images/daniel-2026.webp" alt="Daniel Szychowski, Product &amp; Technology Leader" width="600" height="600" fetchpriority="high" />
         <div class="hero-badge">
           <strong>Daniel Szychowski</strong>
           <span>Head of Product · Szallas Group</span>
@@ -208,27 +208,31 @@
 
   <section id="experience" class="section experience-section">
     <div class="container">
-      <p class="section-kicker">Career Journey</p>
+      <p class="section-kicker">Career Journey · git log --graph</p>
       <h2>From software developer to product &amp; technology executive.</h2>
+      <p class="section-sub">20+ years of shipping, one merge at a time. Each role is a commit on the AmStrongus platform, each stage a branch merged into main.</p>
 
-      <ol class="timeline">
-        <li class="t-tech"><span class="t-years">2003–2004</span><span class="t-role">Software Engineer</span><span class="t-co">Network Technologies Polska</span></li>
-        <li class="t-tech"><span class="t-years">2005–2007</span><span class="t-role">I18n Software Engineer (Team Lead)</span><span class="t-co">Symantec</span></li>
-        <li class="t-tech"><span class="t-years">2007–2009</span><span class="t-role">Senior Software Engineer</span><span class="t-co">Marketplanet</span></li>
-        <li class="t-bridge"><span class="t-years">2009–2015</span><span class="t-role">Field IT Program Manager, EMEA</span><span class="t-co">Microsoft</span></li>
-        <li class="t-bridge"><span class="t-years">2015–2017</span><span class="t-role">IT Technology Platform Lead</span><span class="t-co">The Coca-Cola Company</span></li>
-        <li class="t-bridge"><span class="t-years">2017–2019</span><span class="t-role">Head of Software Engineering</span><span class="t-co">Benefit Systems International</span></li>
-        <li class="t-bridge"><span class="t-years">2019–2022</span><span class="t-role">VP of Development, Country Lead, Board Member</span><span class="t-co">Rydoo</span></li>
-        <li class="t-product"><span class="t-years">2022–2023</span><span class="t-role">Group Product Manager</span><span class="t-co">Ignite Procurement</span></li>
-        <li class="t-product"><span class="t-years">2024–2026</span><span class="t-role">Senior Product Manager (Platform / Group Scope)</span><span class="t-co">Equinix</span></li>
-        <li class="t-exec"><span class="t-years">2026–present</span><span class="t-role">Head of Product</span><span class="t-co">Szallas Group</span></li>
-      </ol>
-      <ul class="timeline-legend" aria-label="Career phases">
-        <li class="t-tech">Software engineering</li>
-        <li class="t-bridge">Engineering leadership</li>
-        <li class="t-product">Product management</li>
-        <li class="t-exec">Product &amp; technology executive</li>
-      </ul>
+      <div class="gitgraph" id="gitgraph">
+        <div class="gg-head"><span class="gg-cmd">$ git log --graph --all</span>
+          <ul class="gg-legend" aria-label="Career branches"><li class="lane-0">main</li><li class="lane-1">engineering</li><li class="lane-2">leadership</li><li class="lane-3">product</li><li class="lane-4">executive</li></ul></div>
+        <svg class="gg-lines" aria-hidden="true"></svg>
+        <ol class="gg-list">
+          <li class="gg-row gg-current lane-4" data-id="szallas" data-lane="4" data-parents="equinix"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-szallas-group.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">Aug 2026 – present</span><span class="gg-tag lane-4">HEAD → executive</span><span class="gg-msg">feat: Head of Product <span class="gg-at">@ Szallas Group</span></span><span class="gg-desc">Central product organization of a CEE travel platform across 5 markets.</span></div></li>
+          <li class="gg-row gg-merge lane-0" data-id="m-prod" data-lane="0" data-parents="m-lead equinix"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2026</span><span class="gg-tag lane-0">main</span><span class="gg-msg">Merge branch 'product' into main</span></div></li>
+          <li class="gg-row gg-commit lane-3" data-id="equinix" data-lane="3" data-parents="ignite"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-equinix.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2024 – 2026</span><span class="gg-msg">feat: Senior Product Manager (Platform / Group Scope) <span class="gg-at">@ Equinix</span></span><span class="gg-desc">DCIM platform for 240+ data centers, AI-enabled product management.</span></div></li>
+          <li class="gg-row gg-commit lane-3" data-id="ignite" data-lane="3" data-parents="rydoo"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-ignite.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2022 – 2023</span><span class="gg-msg">feat: Group Product Manager <span class="gg-at">@ Ignite Procurement</span></span><span class="gg-desc">Two new SaaS products, MVPs in 3 months, 2x delivery speed.</span></div></li>
+          <li class="gg-row gg-merge lane-0" data-id="m-lead" data-lane="0" data-parents="m-eng rydoo"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2022</span><span class="gg-msg">Merge branch 'leadership' into main</span></div></li>
+          <li class="gg-row gg-commit lane-2" data-id="rydoo" data-lane="2" data-parents="benefit"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-rydoo.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2019 – 2022</span><span class="gg-msg">feat: VP of Development, Country Lead, Board Member <span class="gg-at">@ Rydoo</span></span><span class="gg-desc">ARR to €78M, product-led growth, 1M active users, carve-out and sale.</span></div></li>
+          <li class="gg-row gg-commit lane-2" data-id="benefit" data-lane="2" data-parents="cocacola"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-benefit-systems.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2017 – 2019</span><span class="gg-msg">feat: Head of Software Engineering <span class="gg-at">@ Benefit Systems International</span></span><span class="gg-desc">Scaled Multisport to 5 new markets and 1M users, ~95% less downtime.</span></div></li>
+          <li class="gg-row gg-commit lane-2" data-id="cocacola" data-lane="2" data-parents="microsoft"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-coca-cola.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2015 – 2017</span><span class="gg-msg">feat: IT Technology Platform Lead <span class="gg-at">@ The Coca-Cola Company</span></span><span class="gg-desc">Grew the Warsaw IT Center of Excellence by 50+ people, ~€10M cost savings.</span></div></li>
+          <li class="gg-row gg-commit lane-2" data-id="microsoft" data-lane="2" data-parents="marketplanet"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-microsoft.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2009 – 2015</span><span class="gg-msg">feat: Field IT Program Manager, EMEA <span class="gg-at">@ Microsoft</span></span><span class="gg-desc">Delivered two Azure data centers (Amsterdam, Dublin) and 25+ EMEA sites.</span></div></li>
+          <li class="gg-row gg-merge lane-0" data-id="m-eng" data-lane="0" data-parents="init marketplanet"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2009</span><span class="gg-msg">Merge branch 'engineering' into main</span></div></li>
+          <li class="gg-row gg-commit lane-1" data-id="marketplanet" data-lane="1" data-parents="symantec"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-marketplanet.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2007 – 2009</span><span class="gg-msg">feat: Senior Software Engineer <span class="gg-at">@ Marketplanet</span></span><span class="gg-desc">Enterprise procurement systems, backend and frontend.</span></div></li>
+          <li class="gg-row gg-commit lane-1" data-id="symantec" data-lane="1" data-parents="ntp"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-symantec.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2005 – 2007</span><span class="gg-msg">feat: I18n Software Engineer (Team Lead) <span class="gg-at">@ Symantec</span></span><span class="gg-desc">Led a team of 5 i18n engineers on global security software.</span></div></li>
+          <li class="gg-row gg-commit lane-1" data-id="ntp" data-lane="1" data-parents="init"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-ntp.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2003 – 2004</span><span class="gg-msg">feat: Software Engineer <span class="gg-at">@ Network Technologies Polska</span></span><span class="gg-desc">First production code: software design and product development.</span></div></li>
+          <li class="gg-row gg-root lane-0" data-id="init" data-lane="0" data-parents=""><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2003</span><span class="gg-msg">Initial commit: hello, world</span></div></li>
+        </ol>
+      </div>
 
       <h3 class="subhead">Selected impact</h3>
       <div class="cases">
@@ -336,6 +340,6 @@
   </div>
 </div>
 
-<script src="script.js?v=20261206" defer></script>
+<script src="script.js?v=20261206d" defer></script>
 </body>
 </html>
