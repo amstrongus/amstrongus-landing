@@ -270,6 +270,9 @@ h3 { letter-spacing: -.01em; }
 .gg-merge .gg-msg, .gg-root .gg-msg { font: 500 14px ui-monospace, SFMono-Regular, Menlo, monospace; color: #7d8590; }
 .gg-at { color: var(--c); }
 .gg-desc { flex-basis: 100%; padding-left: 46px; color: #c9d1d9; font-size: 14px; }
+.gg-points { flex-basis: 100%; margin: 6px 0 2px; padding: 0 0 0 46px; list-style: none; display: grid; gap: 4px; font-size: 14px; color: #c9d1d9; }
+.gg-points li { position: relative; padding-left: 16px; }
+.gg-points li::before { content: ""; position: absolute; left: 2px; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--c); }
 
 .subhead { margin: 64px 0 20px; font-size: 24px; }
 .cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
@@ -386,6 +389,6 @@ h3 { letter-spacing: -.01em; }
   .gg-head { padding: 12px 14px; }
   .gg-legend { font-size: 12px; gap: 4px 12px; }
   .gg-msg { font-size: 15px; }
-  .gg-desc { padding-left: 0; }
+  .gg-desc, .gg-points { padding-left: 0; }
   .consent-actions .btn { width: auto; flex: 1; }
 }
