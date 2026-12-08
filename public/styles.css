@@ -213,7 +213,7 @@ h3 { letter-spacing: -.01em; }
   --lane-w: 42px;
   --lanes: 5;
   --gutter: calc(var(--lane-w) * var(--lanes) + 12px);
-  --l0: #f2cc60; --l1: #58a6ff; --l2: #2dd4bf; --l3: #56d364; --l4: #c084fc;
+  --l0: #8b949e; --l1: #58a6ff; --l2: #2dd4bf; --l3: #56d364; --l4: #c084fc;
   position: relative;
   background: #0d1117; color: #e6edf3;
   border: 1px solid rgba(255,255,255,.14); border-radius: 14px; overflow: hidden;
@@ -259,7 +259,7 @@ h3 { letter-spacing: -.01em; }
   background: color-mix(in srgb, var(--c) 7%, transparent);
   padding: 7px 12px; min-height: 40px; transition: background .15s;
 }
-.gg-sha { font: 600 13px ui-monospace, SFMono-Regular, Menlo, monospace; color: #f2cc60; opacity: .85; min-width: 36px; }
+.gg-sha { font: 600 13px ui-monospace, SFMono-Regular, Menlo, monospace; color: #8b949e; min-width: 36px; }
 .gg-tag {
   font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace;
   color: #0d1117; background: var(--c); padding: 1px 8px; border-radius: 6px;
