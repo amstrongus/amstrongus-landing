@@ -212,6 +212,7 @@ h3 { letter-spacing: -.01em; }
 .gitgraph {
   --lane-w: 42px;
   --lanes: 5;
+  --year-h: 50px; /* branch length: one year of a role */
   --gutter: calc(var(--lane-w) * var(--lanes) + 12px);
   --l0: #f2cc60; --l1: #58a6ff; --l2: #2dd4bf; --l3: #56d364; --l4: #c084fc;
   position: relative;
@@ -237,6 +238,7 @@ h3 { letter-spacing: -.01em; }
   padding: 10px 20px 10px calc(var(--gutter) + 20px);
   min-height: 56px;
 }
+.gg-commit { min-height: calc(var(--years, 1) * var(--year-h)); }
 .gg-row:hover .gg-text { background: color-mix(in srgb, var(--c) 16%, transparent); }
 .gg-row[data-lane="0"] { --lane: 0; } .gg-row[data-lane="1"] { --lane: 1; } .gg-row[data-lane="2"] { --lane: 2; }
 .gg-row[data-lane="3"] { --lane: 3; } .gg-row[data-lane="4"] { --lane: 4; }
@@ -378,7 +380,7 @@ h3 { letter-spacing: -.01em; }
   .logo-row { gap: 18px 30px; }
   .logo-row img { height: 26px; }
 
-  .gitgraph { --lane-w: 21px; }
+  .gitgraph { --lane-w: 21px; --year-h: 56px; }
   .gg-row { padding-left: calc(var(--gutter) + 8px); padding-right: 12px; }
   .gg-node { --size: 24px; left: calc(10px + var(--lane-w) * var(--lane) + var(--lane-w) / 2 - var(--size) / 2); border-width: 2px; top: 14px; }
   .gg-head { padding: 12px 14px; }
