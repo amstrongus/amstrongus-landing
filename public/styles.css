@@ -212,9 +212,8 @@ h3 { letter-spacing: -.01em; }
 .gitgraph {
   --lane-w: 42px;
   --lanes: 5;
-  --year-h: 50px; /* branch length: one year of a role */
   --gutter: calc(var(--lane-w) * var(--lanes) + 12px);
-  --l0: #f2cc60; --l1: #58a6ff; --l2: #2dd4bf; --l3: #56d364; --l4: #c084fc;
+  --l0: #8b949e; --l1: #58a6ff; --l2: #2dd4bf; --l3: #56d364; --l4: #c084fc;
   position: relative;
   background: #0d1117; color: #e6edf3;
   border: 1px solid rgba(255,255,255,.14); border-radius: 14px; overflow: hidden;
@@ -238,7 +237,6 @@ h3 { letter-spacing: -.01em; }
   padding: 10px 20px 10px calc(var(--gutter) + 20px);
   min-height: 56px;
 }
-.gg-commit { min-height: calc(var(--years, 1) * var(--year-h)); }
 .gg-row:hover .gg-text { background: color-mix(in srgb, var(--c) 16%, transparent); }
 .gg-row[data-lane="0"] { --lane: 0; } .gg-row[data-lane="1"] { --lane: 1; } .gg-row[data-lane="2"] { --lane: 2; }
 .gg-row[data-lane="3"] { --lane: 3; } .gg-row[data-lane="4"] { --lane: 4; }
@@ -261,7 +259,7 @@ h3 { letter-spacing: -.01em; }
   background: color-mix(in srgb, var(--c) 7%, transparent);
   padding: 7px 12px; min-height: 40px; transition: background .15s;
 }
-.gg-sha { font: 600 13px ui-monospace, SFMono-Regular, Menlo, monospace; color: #f2cc60; opacity: .85; min-width: 36px; }
+.gg-sha { font: 600 13px ui-monospace, SFMono-Regular, Menlo, monospace; color: #8b949e; min-width: 36px; }
 .gg-tag {
   font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace;
   color: #0d1117; background: var(--c); padding: 1px 8px; border-radius: 6px;
@@ -270,6 +268,9 @@ h3 { letter-spacing: -.01em; }
 .gg-merge .gg-msg, .gg-root .gg-msg { font: 500 14px ui-monospace, SFMono-Regular, Menlo, monospace; color: #7d8590; }
 .gg-at { color: var(--c); }
 .gg-desc { flex-basis: 100%; padding-left: 46px; color: #c9d1d9; font-size: 14px; }
+.gg-points { flex-basis: 100%; margin: 6px 0 2px; padding: 0 0 0 46px; list-style: none; display: grid; gap: 4px; font-size: 14px; color: #c9d1d9; }
+.gg-points li { position: relative; padding-left: 16px; }
+.gg-points li::before { content: ""; position: absolute; left: 2px; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--c); }
 
 .subhead { margin: 64px 0 20px; font-size: 24px; }
 .cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
@@ -380,12 +381,12 @@ h3 { letter-spacing: -.01em; }
   .logo-row { gap: 18px 30px; }
   .logo-row img { height: 26px; }
 
-  .gitgraph { --lane-w: 21px; --year-h: 56px; }
+  .gitgraph { --lane-w: 21px; }
   .gg-row { padding-left: calc(var(--gutter) + 8px); padding-right: 12px; }
   .gg-node { --size: 24px; left: calc(10px + var(--lane-w) * var(--lane) + var(--lane-w) / 2 - var(--size) / 2); border-width: 2px; top: 14px; }
   .gg-head { padding: 12px 14px; }
   .gg-legend { font-size: 12px; gap: 4px 12px; }
   .gg-msg { font-size: 15px; }
-  .gg-desc { padding-left: 0; }
+  .gg-desc, .gg-points { padding-left: 0; }
   .consent-actions .btn { width: auto; flex: 1; }
 }
