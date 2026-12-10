@@ -1,14 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="pill" data-motion>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daniel Szychowski – Fractional CPTO, CPO &amp; CTO | AmStrongus</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Szychowski – Fractional CPTO, CPO &amp; CTO | AmStrongus</title>
   <meta name="description" content="Daniel Szychowski: Product &amp; Technology leader with 20+ years at Microsoft, Coca-Cola, Rydoo, Equinix and Szallas Group. Fractional CPTO, product strategy and AI consulting." />
   <link rel="canonical" href="https://amstrongus.com/" />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Daniel Szychowski" />
-  <meta name="theme-color" content="#021f23" />
+  <meta name="theme-color" content="#ffffff" />
 
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="AmStrongus" />
@@ -27,8 +27,6 @@
   <meta name="twitter:description" content="Scale products. Build product organizations. Deliver outcomes." />
   <meta name="twitter:image" content="https://amstrongus.com/images/og-image-2026.jpg" />
 
-  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=20261208d" />
   <link rel="icon" type="image/x-icon" href="favicon.ico?v=2" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2" />
@@ -87,260 +85,516 @@
     ]
   }
   </script>
+  <link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/newsreader-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/newsreader-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/hanken-grotesk-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/hanken-grotesk-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  </style>
+<link rel="stylesheet" href="assets/system.css?v=20261210">
+<link rel="stylesheet" href="assets/motion/motion.css?v=20261210">
+<link rel="stylesheet" href="assets/layout/layout.css?v=20261210">
+<style>
+:root {
+  --p-bg: #ffffff; --p-surface: #f2f3f3; --p-ink: #0f2a2d; --p-muted: #5c6d70;
+  --p-accent: #0c6d73; --p-accent-ink: #ffffff; --p-action: #0c6d73; --p-action-ink: #ffffff;
+  --p-inv-bg: #0f2a2d; --p-inv-surface: #1e373a; --p-inv-ink: #ffffff; --p-inv-muted: #9ca7a9;
+  --p-inv-accent: #ffffff; --p-inv-accent-ink: #0f2a2d; --p-inv-action: #ffffff; --p-inv-action-ink: #0f2a2d;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+  --display-tracking-xl: -0.025em;
+  --ly-scale: 1.06;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<style>
+  /* page CSS: the client's logo image in the bar, the language switch, the case logos and career icons */
+  html[data-buttons="pill"] { --r-btn: 10px; }
+  /* logo lockup: the Am mark, a thin rule, the name; all three centred on one horizontal axis */
+  .nav__logo { align-items: center; gap: 12px; line-height: 1; }
+  .nav__logo img { width: auto; height: 22px; display: block; position: relative; top: -0.12em; }
+  .nav__rule { width: 1px; height: 24px; background: var(--line-strong, #c9d3d3); flex: none; position: relative; top: -0.12em; }
+  .nav__name { display: block; padding-bottom: 0.08em; }
+  @media (min-width: 1024px) { .nav--split .nav__logo { font-size: 24px; } }
+  @media (max-width: 639px) { .nav__logo { gap: 8px; } .nav__logo img { height: 18px; } .nav__rule { height: 20px; } }
+  .footer .nav__logo { display: inline-flex; }
+  /* the hero's two buttons share one width */
+  @media (min-width: 640px) { .hero__text > .btn-row { display: inline-grid; grid-template-columns: 1fr 1fr; width: max-content; } }
+  .hero__text > .btn-row > .btn { justify-content: center; }
+  @media (min-width: 1024px) {
+  }
+  .lang { display: flex; gap: var(--s-1); }
+  .lang__btn { display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid transparent; border-radius: var(--r-sm); background: none; cursor: pointer; }
+  .lang__btn svg { width: 24px; height: 16px; border-radius: 2px; box-shadow: 0 0 0 1px var(--line); }
+  .lang__btn[aria-pressed="true"] { border-color: var(--line); background: var(--g-alt); }
+  .lang__btn:not([aria-pressed="true"]) svg { opacity: .75; }
+  .lang__btn:hover svg { opacity: 1; }
+  @media (max-width: 1023px) { .nav:not(.is-open) .nav__actions > .lang { display: flex; } }
+  @media (max-width: 639px) { .nav:not(.is-open) .nav__actions > .btn--primary { display: none; } .lang__btn { width: 40px; } }
+  .case { display: flex; flex-direction: column; gap: var(--s-4); padding-top: var(--s-5); border-top: 1px solid var(--line); }
+  .ly-float__title strong { font-weight: 600; }
+  .case h3 { font: 600 var(--t-card)/1.25 var(--font-display); color: var(--ink); }
+  .case__logo { height: 32px; width: auto; max-width: 160px; object-fit: contain; object-position: left; }
+  .career .rows__name { display: flex; align-items: center; gap: var(--s-3); }
+  .career .rows__name img { width: 32px; height: 32px; border-radius: 8px; flex: none; }
+  .career__rows { margin-bottom: var(--s-8, 64px); }
+  /* career as a git graph, light version on white (from the live site) */
+  main > section#career { height: auto; min-height: 100svh; }
+  /* the statement is one paragraph: the section takes its own height, not a whole screen */
+  main > section#approach { height: auto; min-height: 0; padding: clamp(56px, 7vw, 96px) 0; background: #f4f8f8; }
+  main > section#cases { height: auto; min-height: 0; }
+  main > section#cases > .wrap { height: auto; }
+  main > section#approach > .wrap { height: auto; }
+  main > section#career > .wrap { height: auto; }
+  .gitgraph { --lane-w: 42px; --lanes: 5; --gutter: calc(var(--lane-w) * var(--lanes) + 12px);
+    --l0: #8b949e; --l1: #2f6fd6; --l2: #0c6d73; --l3: #2f8f46; --l4: #8250df;
+    --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+    position: relative; background: #fff; color: var(--ink); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
+  .gitgraph .lane-0 { --c: var(--l0); } .gitgraph .lane-1 { --c: var(--l1); } .gitgraph .lane-2 { --c: var(--l2); }
+  .gitgraph .lane-3 { --c: var(--l3); } .gitgraph .lane-4 { --c: var(--l4); }
+  .gg-head { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; padding: 14px 20px; background: #f6f8fa; border-bottom: 1px solid var(--line); }
+  .gg-cmd { font: 600 14px var(--mono); color: #57606a; }
+  .gg-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; font: 600 13px var(--mono); }
+  .gg-legend li { color: var(--c); display: flex; align-items: center; gap: 6px; }
+  .gg-legend li::before { content: ""; width: 14px; height: 3px; border-radius: 2px; background: var(--c); }
+  .gg-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+  .gg-lines path { fill: none; stroke-width: 3; stroke-linecap: round; }
+  .gg-list { list-style: none; margin: 0; padding: 10px 0 14px; position: relative; }
+  .gg-row { position: relative; padding: 10px 20px 10px calc(var(--gutter) + 20px); min-height: 56px; }
+  .gg-row[data-lane="0"] { --lane: 0; } .gg-row[data-lane="1"] { --lane: 1; } .gg-row[data-lane="2"] { --lane: 2; }
+  .gg-row[data-lane="3"] { --lane: 3; } .gg-row[data-lane="4"] { --lane: 4; }
+  .gg-node { --size: 34px; position: absolute; z-index: 1; left: calc(20px + var(--lane-w) * var(--lane) + var(--lane-w) / 2 - var(--size) / 2);
+    top: 12px; width: var(--size); height: var(--size); border-radius: 50%; background: #fff; border: 3px solid var(--c);
+    box-shadow: 0 0 0 3px #fff; display: grid; place-items: center; overflow: hidden; }
+  .gg-node img { width: 76%; height: 76%; object-fit: contain; }
+  .gg-row[data-lane="0"] .gg-node { background: #021f23; }
+  .gg-row.gg-current .gg-node { box-shadow: 0 0 0 3px #fff, 0 0 0 7px color-mix(in srgb, var(--c) 30%, transparent); }
+  .gg-text { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; line-height: 1.4; border-left: 3px solid var(--c); border-radius: 0 8px 8px 0;
+    background: color-mix(in srgb, var(--c) 6%, #fff); padding: 7px 12px; min-height: 40px; transition: background .15s; }
+  .gg-row:hover .gg-text { background: color-mix(in srgb, var(--c) 12%, #fff); }
+  .gg-sha { font: 600 13px var(--mono); color: #6e7781; min-width: 36px; }
+  .gg-tag { font: 700 12px var(--mono); color: #fff; background: var(--c); padding: 1px 8px; border-radius: 6px; }
+  .gg-msg { font-weight: 600; font-size: 16px; color: var(--ink); }
+  .gg-merge .gg-msg, .gg-root .gg-msg { font: 500 14px var(--mono); color: #6e7781; }
+  .gg-at { color: var(--c); }
+  .gg-desc { flex-basis: 100%; padding-left: 46px; color: var(--muted, #4a5b5d); font-size: 14px; }
+  .gg-points { flex-basis: 100%; margin: 6px 0 2px; padding: 0 0 0 46px; list-style: none; display: grid; gap: 4px; font-size: 14px; color: var(--muted, #4a5b5d); }
+  .gg-points li { position: relative; padding-left: 16px; }
+  .gg-points li::before { content: ""; position: absolute; left: 2px; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--c); }
+  @media (max-width: 639px) {
+    .gitgraph { --lane-w: 21px; }
+    .gg-row { padding-left: calc(var(--gutter) + 8px); padding-right: 12px; }
+    .gg-node { --size: 24px; left: calc(10px + var(--lane-w) * var(--lane) + var(--lane-w) / 2 - var(--size) / 2); border-width: 2px; top: 14px; }
+    .gg-head { padding: 12px 14px; } .gg-legend { font-size: 12px; gap: 4px 12px; } .gg-msg { font-size: 15px; }
+    .gg-desc, .gg-points { padding-left: 0; }
+  }
+  #services .grid { align-items: start; }
+  #services .panel { margin: 0; position: relative; height: 520px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--g-alt); overflow: hidden; }
+  .tree__lines { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--accent); stroke-width: 1.5; opacity: .55; vector-effect: non-scaling-stroke; }
+  .tree__lines path { vector-effect: non-scaling-stroke; }
+  .node { position: absolute; left: var(--x); top: var(--y); transform: translateY(-50%); padding: 8px 12px; font-size: 14px; line-height: 1.3; white-space: nowrap; background: var(--bg); border: 1px solid var(--line); border-radius: var(--r-sm); box-shadow: 0 1px 2px rgb(15 42 45 / .06); }
+  .node--mid { font-weight: 500; border-color: color-mix(in oklab, var(--accent) 45%, var(--bg)); }
+  .node--root { font-weight: 500; background: var(--accent); color: var(--accent-ink, #fff); border-color: var(--accent); }
+  @media (max-width: 639px) { .node { font-size: 12px; padding: 5px 7px; } }
+  @media (max-width: 639px) { #services .panel { height: 360px; } }
+  @media (max-width: 639px) {
+    .node { white-space: normal; }
+    .node--root { --x: 2% !important; max-width: 30%; }
+    .node--mid { --x: 35% !important; }
+    .node[data-parent]:not(.node--mid) { --x: 63% !important; max-width: 35%; }
+  }
+  /* analytics consent banner and the footer's cookie settings link */
+  .consent { position: fixed; z-index: 60; left: 16px; right: 16px; bottom: 16px; max-width: 420px; margin-left: auto; padding: 18px 20px; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: 0 12px 32px rgb(15 42 45 / .14); }
+  .consent[hidden] { display: none; }
+  .consent p { margin: 0 0 12px; font-size: 14px; line-height: 1.5; }
+  .consent-actions { display: flex; gap: 10px; }
+  .consent-actions .btn { flex: 1; width: auto; }
+  .link-btn { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+</style>
 </head>
 <body>
-
-<a class="skip-link" href="#main">Skip to content</a>
-
-<header class="site-header">
-  <a href="#home" class="header-logo" aria-label="AmStrongus home">
-    <img src="images/logo-white.webp" alt="AmStrongus" width="96" height="40" />
-  </a>
-  <nav class="nav" aria-label="Main">
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact" class="nav-cta">Let’s talk</a>
-  </nav>
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top" data-i18n="skip">Skip to content</a>
+    <a class="nav__logo" href="#top"><img src="images/logo-am.png" alt="" width="45" height="22"><i class="nav__rule" aria-hidden="true"></i><span class="nav__name">AmStrongus</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#services" data-i18n="nav.services">Services</a></div>
+      <div class="nav__item"><a class="nav__link" href="#cases" data-i18n="nav.cases">Cases</a></div>
+      <div class="nav__item"><a class="nav__link" href="#career" data-i18n="nav.career">Career</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq" data-i18n="nav.faq">Questions</a></div>
+    </nav>
+    <div class="nav__actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button class="lang__btn" type="button" data-lang="en" aria-pressed="true" aria-label="English" title="English">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><clipPath id="gb-c"><path d="M0 0h60v40H0z"/></clipPath><g clip-path="url(#gb-c)"><path d="M0 0h60v40H0z" fill="#012169"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12"/><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7"/></g></svg>
+        </button>
+        <button class="lang__btn" type="button" data-lang="pl" aria-pressed="false" aria-label="Polski" title="Polski">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><path d="M0 0h60v20H0z" fill="#fff"/><path d="M0 20h60v20H0z" fill="#DC143C"/></svg>
+        </button>
+      </div>
+      <a class="btn btn--primary" href="mailto:contact@amstrongus.com?subject=Intro%20call" data-i18n="cta">Book an intro call</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
 </header>
 
-<main id="main">
-  <section id="home" class="hero">
-    <div class="hero-grid" aria-hidden="true"></div>
-    <div class="container hero-inner">
-      <div class="hero-content">
-        <h1 class="hero-name">Daniel Szychowski <span>Fractional CPTO / CPO / CTO</span></h1>
-        <p class="hero-title">Scale products. Build product organizations. Deliver outcomes.</p>
-        <p class="hero-lead">
-          I help companies turn strategy, software, data and AI into measurable business impact — faster, smarter and with stronger product discipline.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:contact@amstrongus.com?subject=Intro%20call%20-%20AmStrongus">Book a 30‑min intro call</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/danielszychowski/" target="_blank" rel="noopener">View LinkedIn</a>
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker" data-i18n="hero.kicker"><span class="dot" aria-hidden="true"></span>20+ years in product and engineering</p>
+        <h1 id="hero-h" data-i18n="hero.h1">Fractional CPTO, CPO &amp; CTO</h1>
+        <p class="hero__lead" data-i18n="hero.lead">Part-time or interim leadership of your product and engineering: strategy, team structure and delivery. Daniel Szychowski grew Rydoo to €78M ARR and has led 250+ people.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:contact@amstrongus.com?subject=Intro%20call"><span data-i18n="cta">Book an intro call</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#services" data-i18n="hero.second">See the services</a></div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="images/daniel-2026.jpg" alt="Daniel Szychowski, portrait" data-i18n-alt="hero.alt" style="--ly-pos: 50% 30%" fetchpriority="high" width="800" height="800" data-source="client" data-subject="the consultant">
+        <div class="ly-float">
+          <div class="ly-float__row"><span class="ly-live" data-i18n="hero.now">Now</span><span data-i18n="hero.since">Since August 2026</span></div>
+          <div class="ly-float__title" data-i18n="hero.role"><strong>Head of Product</strong>, Szallas Group</div>
         </div>
-        <ul class="hero-proof" aria-label="Highlights">
-          <li><strong>20+</strong> years</li>
-          <li><strong>€78M</strong> ARR scaled</li>
-          <li><strong>250+</strong> people led</li>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="services-h"><span data-i18n="svc.h2">Six services for product teams.</span> <span class="muted" data-i18n="svc.h2b">Interim, part-time or as a project.</span></h2></div>
+      <div class="grid">
+        <div class="span-5">
+          <ul class="rows">
+            <li><span class="rows__name" data-i18n="svc.1">Fractional CPTO, CPO or CTO</span><p data-i18n="svc.1p">Executive leadership without a full-time hire.</p></li>
+            <li><span class="rows__name" data-i18n="svc.2">Product strategy</span><p data-i18n="svc.2p">Direction, portfolio focus and North Star metrics.</p></li>
+            <li><span class="rows__name" data-i18n="svc.3">Product discovery</span><p data-i18n="svc.3p">Opportunity mapping, rapid validation and dual-track agile.</p></li>
+            <li><span class="rows__name" data-i18n="svc.4">AI product strategy</span><p data-i18n="svc.4p">RAG, agentic workflows and AI with a business case.</p></li>
+            <li><span class="rows__name" data-i18n="svc.5">Operating model change</span><p data-i18n="svc.5p">Teams that own outcomes, not only delivery.</p></li>
+            <li><span class="rows__name" data-i18n="svc.6">Delivery acceleration</span><p data-i18n="svc.6p">Fewer dependencies and faster releases, same quality.</p></li>
+          </ul>
+        </div>
+        <div class="span-6 start-7">
+          <div class="panel tree" role="img" aria-label="Your product organisation branches into strategy, discovery and delivery, each with two pieces of work." data-i18n-aria="dg.alt">
+            <svg class="tree__lines" aria-hidden="true"></svg>
+            <span class="node node--root" style="--x:4%;--y:50%" data-id="root" data-i18n="dg.root">Your product org</span>
+            <span class="node node--mid" style="--x:45%;--y:25%" data-id="s" data-parent="root" data-i18n="dg.s">Strategy</span>
+            <span class="node node--mid" style="--x:45%;--y:50%" data-id="v" data-parent="root">Discovery</span>
+            <span class="node node--mid" style="--x:45%;--y:75%" data-id="d" data-parent="root" data-i18n="dg.d">Delivery</span>
+            <span class="node" style="--x:77%;--y:18.3%" data-parent="s" data-i18n="dg.s1">North Star metric</span>
+            <span class="node" style="--x:77%;--y:31.7%" data-parent="s" data-i18n="dg.s2">Portfolio focus</span>
+            <span class="node" style="--x:77%;--y:43.3%" data-parent="v" data-i18n="dg.v1">Opportunity map</span>
+            <span class="node" style="--x:77%;--y:56.7%" data-parent="v" data-i18n="dg.v2">5-day validation</span>
+            <span class="node" style="--x:77%;--y:68.3%" data-parent="d">Release train</span>
+            <span class="node" style="--x:77%;--y:81.7%" data-parent="d" data-i18n="dg.d2">Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cases" aria-labelledby="cases-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cases-h"><span data-i18n="cases.h2">Results at four companies.</span> <span class="muted" data-i18n="cases.h2b">Each one led from the product side.</span></h2>
+      </div>
+      <div class="grid">
+        <article class="case span-3">
+          <img class="case__logo" src="images/logos/rydoo.png" alt="Rydoo" width="217" height="63" loading="lazy">
+          <h3 data-i18n="c1.h">Grew ARR to €78M with 1M active users</h3>
+          <p data-i18n="c1.p">VP of Development, 2019 to 2022. Product-led growth, €10M lower annual costs and ISO 27001 and SOC 2 Type II before the sale.</p>
+        </article>
+        <article class="case span-3">
+          <img class="case__logo" src="images/logos/equinix.png" alt="Equinix" width="177" height="85" loading="lazy">
+          <h3 data-i18n="c2.h">Put an MVP in production in 4 months</h3>
+          <p data-i18n="c2.p">Senior Product Manager for a DCIM platform across 240+ data centers. AI-assisted product work made decisions 4x faster.</p>
+        </article>
+        <article class="case span-3">
+          <img class="case__logo" src="images/logos/ignite.png" alt="Ignite Procurement" width="207" height="65" loading="lazy">
+          <h3 data-i18n="c3.h">Shipped two SaaS products in 3 months</h3>
+          <p data-i18n="c3.p">Group Product Manager. Built the product and engineering team and the Warsaw hub from scratch; delivery speed doubled.</p>
+        </article>
+        <article class="case span-3">
+          <img class="case__logo" src="images/logos/szallas-group.png" alt="Szallas Group" width="357" height="62" loading="lazy">
+          <h3 data-i18n="c4.h">Leads product at Szallas Group in five markets</h3>
+          <p data-i18n="c4.p">Head of Product since 2026: the central product organisation for Poland, Hungary, Romania, Czechia and Croatia.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="approach" data-moment="word-highlight" aria-label="How I work" data-i18n-aria="st.label">
+    <div class="wrap">
+      <p class="t-label" data-i18n="st.label">How I work</p>
+      <p class="mo-wh__text" data-i18n="st.text">Technology should not create more process. It should create <strong>progress</strong>: strategy, discovery, delivery, data and security planned as one piece of work.</p>
+    </div>
+  </section>
+
+  <section class="section career" id="career" aria-labelledby="career-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="career-h"><span data-i18n="car.h2">Career from 2003 to today.</span> <span class="muted" data-i18n="car.h2b">From software engineer to product executive.</span></h2>
+      </div>
+      <div class="grid career__rows">
+        <ul class="rows span-6">
+        <li><span class="rows__name"><img src="images/logos/icon-szallas-group.png" alt="" width="32" height="32"><span data-i18n="r1">Head of Product, Szallas Group</span></span><span class="rows__value" data-i18n="r1y">2026 to today</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-equinix.png" alt="" width="32" height="32"><span data-i18n="r2">Senior Product Manager, Equinix</span></span><span class="rows__value">2024 – 2026</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-ignite.png" alt="" width="32" height="32"><span data-i18n="r3">Group Product Manager, Ignite Procurement</span></span><span class="rows__value">2022 – 2023</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-rydoo.png" alt="" width="32" height="32"><span data-i18n="r4">VP of Development and board member, Rydoo</span></span><span class="rows__value">2019 – 2022</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-benefit-systems.png" alt="" width="32" height="32"><span data-i18n="r5">Head of Software Engineering, Benefit Systems</span></span><span class="rows__value">2017 – 2019</span></li>
+        </ul>
+        <ul class="rows span-6">
+        <li><span class="rows__name"><img src="images/logos/icon-coca-cola.png" alt="" width="32" height="32"><span data-i18n="r6">IT Technology Platform Lead, The Coca-Cola Company</span></span><span class="rows__value">2015 – 2017</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-microsoft.png" alt="" width="32" height="32"><span data-i18n="r7">Field IT Program Manager EMEA, Microsoft</span></span><span class="rows__value">2009 – 2015</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-marketplanet.png" alt="" width="32" height="32"><span data-i18n="r8">Senior Software Engineer, Marketplanet</span></span><span class="rows__value">2007 – 2009</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-symantec.png" alt="" width="32" height="32"><span data-i18n="r9">I18n Software Engineer and team lead, Symantec</span></span><span class="rows__value">2005 – 2007</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-ntp.png" alt="" width="32" height="32"><span data-i18n="r10">Software Engineer, Network Technologies Polska</span></span><span class="rows__value">2003 – 2004</span></li>
         </ul>
       </div>
-      <div class="hero-photo">
-        <img src="images/daniel-2026.webp" alt="Daniel Szychowski, Product &amp; Technology Leader" width="600" height="600" fetchpriority="high" />
-        <div class="hero-badge">
-          <strong>Daniel Szychowski</strong>
-          <span>Head of Product · Szallas Group</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="logo-strip" aria-label="Companies Daniel has worked with">
-    <div class="container">
-      <p class="logo-strip-title">20+ years with teams at</p>
-      <ul class="logo-row">
-        <li><img src="images/logos/szallas-group.png" alt="Szallas Group" width="357" height="62" loading="lazy" /></li>
-        <li><img src="images/logos/microsoft.png" alt="Microsoft" width="276" height="60" loading="lazy" /></li>
-        <li><img src="images/logos/coca-cola.png" alt="The Coca-Cola Company" width="163" height="55" loading="lazy" /></li>
-        <li><img src="images/logos/equinix.png" alt="Equinix" width="177" height="85" loading="lazy" /></li>
-        <li><img src="images/logos/rydoo.png" alt="Rydoo" width="217" height="63" loading="lazy" /></li>
-        <li><img src="images/logos/symantec.png" alt="Symantec" width="206" height="55" loading="lazy" /></li>
-        <li><img src="images/logos/benefit-systems.png" alt="Benefit Systems" width="170" height="57" loading="lazy" /></li>
-        <li><img src="images/logos/ignite.png" alt="Ignite Procurement" width="207" height="65" loading="lazy" /></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="about" class="section about-section">
-    <div class="container about-container">
-      <div class="about-content">
-        <p class="section-kicker">Meet Daniel</p>
-        <h2>Product leader with deep technology roots.</h2>
-        <p class="lead">
-          VP-level Product Leader and CPTO with 20+ years of experience driving product strategy, discovery, delivery and transformation across SaaS and infrastructure platforms. Today I am Head of Product at Szallas Group, leading the central product organization of a CEE travel e-commerce platform across five markets.
-        </p>
-        <p>
-          Before that I led product, engineering and IT organizations at Equinix, Ignite Procurement, Rydoo, Benefit Systems, The Coca-Cola Company, Microsoft and Symantec. My work focuses on building customer-centric products, modern product operating models and AI-enabled discovery practices that improve speed, alignment and business outcomes.
-        </p>
-      </div>
-      <div class="stats">
-        <div class="stat"><strong>20+</strong><span>years experience</span></div>
-        <div class="stat"><strong>€78M</strong><span>ARR scaled at Rydoo</span></div>
-        <div class="stat"><strong>250+</strong><span>professionals hired &amp; led</span></div>
-        <div class="stat"><strong>1M+</strong><span>active users served</span></div>
-        <div class="stat"><strong>€20M</strong><span>annual cost optimization</span></div>
-        <div class="stat"><strong>10</strong><span>companies, startup to global</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="services" class="section services-section">
-    <div class="container">
-      <p class="section-kicker">What I Do</p>
-      <h2>Product leadership for companies that need outcomes, not theatre.</h2>
-
-      <div class="cards">
-        <article class="card">
-          <h3>Fractional CPTO, CPO or CTO</h3>
-          <p>Executive product and technology leadership without hiring a full-time executive: interim or part-time. Strategy, team structure, operating model and delivery governance.</p>
-        </article>
-        <article class="card">
-          <h3>Product Strategy</h3>
-          <p>Clear product direction, portfolio focus, North Star Metrics and prioritization models that connect customer value with business goals.</p>
-        </article>
-        <article class="card">
-          <h3>Product Discovery</h3>
-          <p>Customer discovery, opportunity mapping, rapid validation and dual-track agile to reduce waste and improve product decisions.</p>
-        </article>
-        <article class="card">
-          <h3>AI Product Strategy</h3>
-          <p>AI-native product design, RAG platforms, agentic workflows and practical AI adoption focused on real value, not hype.</p>
-        </article>
-        <article class="card">
-          <h3>Product Operating Model Transformation</h3>
-          <p>Turn delivery-heavy organizations into outcome-driven product organizations with stronger ownership, alignment and accountability.</p>
-        </article>
-        <article class="card">
-          <h3>Software Delivery Acceleration</h3>
-          <p>Improve delivery flow, reduce dependencies, modernize architecture and help teams ship faster without breaking quality.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience" class="section experience-section">
-    <div class="container">
-      <p class="section-kicker">Career Journey · git log --graph</p>
-      <h2>From software developer to product &amp; technology executive.</h2>
-      <p class="section-sub">20+ years of shipping, one merge at a time. Each role is a commit on the AmStrongus platform, each stage a branch merged into main.</p>
-
       <div class="gitgraph" id="gitgraph">
         <div class="gg-head"><span class="gg-cmd">$ git log --graph --all</span>
-          <ul class="gg-legend" aria-label="Career branches"><li class="lane-0">main</li><li class="lane-1">engineering</li><li class="lane-2">leadership</li><li class="lane-3">product</li><li class="lane-4">executive</li></ul></div>
+          <ul class="gg-legend" aria-label="Career branches" data-i18n-aria="gg.legend"><li class="lane-0">main</li><li class="lane-1">engineering</li><li class="lane-2">leadership</li><li class="lane-3">product</li><li class="lane-4">executive</li></ul></div>
         <svg class="gg-lines" aria-hidden="true"></svg>
         <ol class="gg-list">
-          <li class="gg-row gg-current lane-4" data-id="szallas" data-lane="4" data-parents="equinix"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-szallas-group.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">Aug 2026 – present</span><span class="gg-tag lane-4">HEAD → executive</span><span class="gg-msg">Head of Product <span class="gg-at">@ Szallas Group</span></span><span class="gg-desc">Central product organization of a CEE travel platform across 5 markets.</span></div></li>
-          <li class="gg-row gg-merge lane-0" data-id="m-prod" data-lane="0" data-parents="m-lead equinix"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2026</span><span class="gg-tag lane-0">main</span><span class="gg-msg">Merge branch 'product' into main</span></div></li>
-          <li class="gg-row gg-commit lane-3" data-id="equinix" data-lane="3" data-parents="ignite"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-equinix.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2024 – 2026</span><span class="gg-msg">Senior Product Manager (Platform / Group Scope) <span class="gg-at">@ Equinix</span></span><span class="gg-desc">DCIM platform for 240+ data centers, AI-enabled product management.</span><ul class="gg-points"><li>Led a 4-team product transformation and a 35-person global release train</li><li>“Golden Configuration” MVP in production in 4 months</li><li>AI-enabled product management: 4x faster decisions, ~5-day hypothesis validation</li></ul></div></li>
-          <li class="gg-row gg-commit lane-3" data-id="ignite" data-lane="3" data-parents="rydoo"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-ignite.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2022 – 2023</span><span class="gg-msg">Group Product Manager <span class="gg-at">@ Ignite Procurement</span></span><span class="gg-desc">Two new SaaS products, MVPs in 3 months, 2x delivery speed.</span><ul class="gg-points"><li>Built the product and engineering team from scratch, plus the Warsaw engineering hub</li><li>~40% shorter contract processing, +12% user base</li></ul></div></li>
-          <li class="gg-row gg-merge lane-0" data-id="m-lead" data-lane="0" data-parents="m-eng rydoo"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2022</span><span class="gg-msg">Merge branch 'leadership' into main</span></div></li>
-          <li class="gg-row gg-commit lane-2" data-id="rydoo" data-lane="2" data-parents="benefit"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-rydoo.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2019 – 2022</span><span class="gg-msg">VP of Development, Country Lead, Board Member <span class="gg-at">@ Rydoo</span></span><span class="gg-desc">ARR to €78M, product-led growth, 1M active users, carve-out and sale.</span><ul class="gg-points"><li>€10M lower annual costs, ~40% faster time-to-market</li><li>New enterprise product strategy</li><li>Org redesign across Poland, Belgium and Portugal</li><li>ISO 27001 and SOC 2 Type II</li></ul></div></li>
-          <li class="gg-row gg-commit lane-2" data-id="benefit" data-lane="2" data-parents="cocacola"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-benefit-systems.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2017 – 2019</span><span class="gg-msg">Head of Software Engineering <span class="gg-at">@ Benefit Systems International</span></span><span class="gg-desc">Scaled Multisport to 5 new markets and 1M users, ~95% less downtime.</span></div></li>
-          <li class="gg-row gg-commit lane-2" data-id="cocacola" data-lane="2" data-parents="microsoft"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-coca-cola.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2015 – 2017</span><span class="gg-msg">IT Technology Platform Lead <span class="gg-at">@ The Coca-Cola Company</span></span><span class="gg-desc">Grew the Warsaw IT Center of Excellence by 50+ people, ~€10M cost savings.</span></div></li>
-          <li class="gg-row gg-commit lane-2" data-id="microsoft" data-lane="2" data-parents="marketplanet"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-microsoft.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2009 – 2015</span><span class="gg-msg">Field IT Program Manager, EMEA <span class="gg-at">@ Microsoft</span></span><span class="gg-desc">Delivered two Azure data centers (Amsterdam, Dublin) and 25+ EMEA sites.</span></div></li>
-          <li class="gg-row gg-merge lane-0" data-id="m-eng" data-lane="0" data-parents="init marketplanet"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2009</span><span class="gg-msg">Merge branch 'engineering' into main</span></div></li>
-          <li class="gg-row gg-commit lane-1" data-id="marketplanet" data-lane="1" data-parents="symantec"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-marketplanet.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2007 – 2009</span><span class="gg-msg">Senior Software Engineer <span class="gg-at">@ Marketplanet</span></span><span class="gg-desc">Enterprise procurement systems, backend and frontend.</span></div></li>
-          <li class="gg-row gg-commit lane-1" data-id="symantec" data-lane="1" data-parents="ntp"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-symantec.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2005 – 2007</span><span class="gg-msg">I18n Software Engineer (Team Lead) <span class="gg-at">@ Symantec</span></span><span class="gg-desc">Led a team of 5 i18n engineers on global security software.</span></div></li>
-          <li class="gg-row gg-commit lane-1" data-id="ntp" data-lane="1" data-parents="init"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-ntp.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2003 – 2004</span><span class="gg-msg">Software Engineer <span class="gg-at">@ Network Technologies Polska</span></span><span class="gg-desc">First production code: software design and product development.</span></div></li>
-          <li class="gg-row gg-root lane-0" data-id="init" data-lane="0" data-parents=""><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy" /></span><div class="gg-text"><span class="gg-sha">2003</span><span class="gg-msg">Initial commit: hello, world</span></div></li>
+          <li class="gg-row gg-current lane-4" data-id="szallas" data-lane="4" data-parents="equinix"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-szallas-group.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha" data-i18n="ggy1">Aug 2026 – present</span><span class="gg-tag lane-4">HEAD → executive</span><span class="gg-msg">Head of Product <span class="gg-at">@ Szallas Group</span></span><span class="gg-desc" data-i18n="gg.szallas">Central product organisation of a CEE travel platform across 5 markets.</span></div></li>
+          <li class="gg-row gg-merge lane-0" data-id="m-prod" data-lane="0" data-parents="m-lead equinix"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2026</span><span class="gg-tag lane-0">main</span><span class="gg-msg">Merge branch 'product' into main</span></div></li>
+          <li class="gg-row gg-commit lane-3" data-id="equinix" data-lane="3" data-parents="ignite"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-equinix.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2024 – 2026</span><span class="gg-msg">Senior Product Manager (Platform / Group Scope) <span class="gg-at">@ Equinix</span></span><span class="gg-desc" data-i18n="gg.equinix">DCIM platform for 240+ data centres, AI-enabled product management.</span><ul class="gg-points"><li data-i18n="gg.equinix.1">Led a 4-team product transformation and a 35-person global release train</li><li data-i18n="gg.equinix.2">“Golden Configuration” MVP in production in 4 months</li><li data-i18n="gg.equinix.3">AI-enabled product management: 4x faster decisions, ~5-day hypothesis validation</li></ul></div></li>
+          <li class="gg-row gg-commit lane-3" data-id="ignite" data-lane="3" data-parents="rydoo"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-ignite.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2022 – 2023</span><span class="gg-msg">Group Product Manager <span class="gg-at">@ Ignite Procurement</span></span><span class="gg-desc" data-i18n="gg.ignite">Two new SaaS products, MVPs in 3 months, 2x delivery speed.</span><ul class="gg-points"><li data-i18n="gg.ignite.1">Built the product and engineering team from scratch, plus the Warsaw engineering hub</li><li data-i18n="gg.ignite.2">~40% shorter contract processing, +12% user base</li></ul></div></li>
+          <li class="gg-row gg-merge lane-0" data-id="m-lead" data-lane="0" data-parents="m-eng rydoo"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2022</span><span class="gg-msg">Merge branch 'leadership' into main</span></div></li>
+          <li class="gg-row gg-commit lane-2" data-id="rydoo" data-lane="2" data-parents="benefit"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-rydoo.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2019 – 2022</span><span class="gg-msg">VP of Development, Country Lead, Board Member <span class="gg-at">@ Rydoo</span></span><span class="gg-desc" data-i18n="gg.rydoo">ARR to €78M, product-led growth, 1M active users, carve-out and sale.</span><ul class="gg-points"><li data-i18n="gg.rydoo.1">€10M lower annual costs, ~40% faster time-to-market</li><li data-i18n="gg.rydoo.2">New enterprise product strategy</li><li data-i18n="gg.rydoo.3">Org redesign across Poland, Belgium and Portugal</li><li data-i18n="gg.rydoo.4">ISO 27001 and SOC 2 Type II</li></ul></div></li>
+          <li class="gg-row gg-commit lane-2" data-id="benefit" data-lane="2" data-parents="cocacola"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-benefit-systems.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2017 – 2019</span><span class="gg-msg">Head of Software Engineering <span class="gg-at">@ Benefit Systems International</span></span><span class="gg-desc" data-i18n="gg.benefit">Scaled Multisport to 5 new markets and 1M users, ~95% less downtime.</span></div></li>
+          <li class="gg-row gg-commit lane-2" data-id="cocacola" data-lane="2" data-parents="microsoft"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-coca-cola.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2015 – 2017</span><span class="gg-msg">IT Technology Platform Lead <span class="gg-at">@ The Coca-Cola Company</span></span><span class="gg-desc" data-i18n="gg.cocacola">Grew the Warsaw IT Center of Excellence by 50+ people, ~€10M cost savings.</span></div></li>
+          <li class="gg-row gg-commit lane-2" data-id="microsoft" data-lane="2" data-parents="marketplanet"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-microsoft.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2009 – 2015</span><span class="gg-msg">Field IT Program Manager, EMEA <span class="gg-at">@ Microsoft</span></span><span class="gg-desc" data-i18n="gg.microsoft">Delivered two Azure data centres (Amsterdam, Dublin) and 25+ EMEA sites.</span></div></li>
+          <li class="gg-row gg-merge lane-0" data-id="m-eng" data-lane="0" data-parents="init marketplanet"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2009</span><span class="gg-msg">Merge branch 'engineering' into main</span></div></li>
+          <li class="gg-row gg-commit lane-1" data-id="marketplanet" data-lane="1" data-parents="symantec"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-marketplanet.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2007 – 2009</span><span class="gg-msg">Senior Software Engineer <span class="gg-at">@ Marketplanet</span></span><span class="gg-desc" data-i18n="gg.marketplanet">Enterprise procurement systems, backend and frontend.</span></div></li>
+          <li class="gg-row gg-commit lane-1" data-id="symantec" data-lane="1" data-parents="ntp"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-symantec.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2005 – 2007</span><span class="gg-msg">I18n Software Engineer (Team Lead) <span class="gg-at">@ Symantec</span></span><span class="gg-desc" data-i18n="gg.symantec">Led a team of 5 i18n engineers on global security software.</span></div></li>
+          <li class="gg-row gg-commit lane-1" data-id="ntp" data-lane="1" data-parents="init"><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-ntp.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2003 – 2004</span><span class="gg-msg">Software Engineer <span class="gg-at">@ Network Technologies Polska</span></span><span class="gg-desc" data-i18n="gg.ntp">First production code: software design and product development.</span></div></li>
+          <li class="gg-row gg-root lane-0" data-id="init" data-lane="0" data-parents=""><span class="gg-node" aria-hidden="true"><img src="images/logos/icon-amstrongus.png" alt="" width="96" height="96" loading="lazy"></span><div class="gg-text"><span class="gg-sha">2003</span><span class="gg-msg">Initial commit: hello, world</span></div></li>
         </ol>
       </div>
-
-      <h3 class="subhead">Selected impact</h3>
-      <div class="cases">
-        <article class="case">
-          <img src="images/logos/szallas-group.png" alt="Szallas Group" width="357" height="62" loading="lazy" />
-          <dl>
-            <dt>Context</dt><dd>Leading CEE travel e-commerce platform (hotel booking) in Poland, Hungary, Romania, Czech Republic and Croatia.</dd>
-            <dt>Role</dt><dd>Head of Product: central product organization across user journey, funnel &amp; monetization, mobile apps, channel managers and partnerships.</dd>
-            <dt>Impact</dt><dd>Driving the multi-year rewrite of the core regional platform and <strong>conversion and monetization</strong> growth.</dd>
-          </dl>
-        </article>
-        <article class="case">
-          <img src="images/logos/rydoo.png" alt="Rydoo" width="217" height="63" loading="lazy" />
-          <dl>
-            <dt>Context</dt><dd>Expense management SaaS in a post-COVID market, ahead of a company sale.</dd>
-            <dt>Role</dt><dd>VP of Development: new enterprise product strategy, product-led growth model, product carve-out, org redesign across Poland, Belgium and Portugal.</dd>
-            <dt>Impact</dt><dd>ARR growth to <strong>€78M</strong>, <strong>1M active users</strong> in 2 years, <strong>€10M</strong> lower annual costs, ~40% faster time-to-market, ISO 27001 and SOC 2 Type II.</dd>
-          </dl>
-        </article>
-        <article class="case">
-          <img src="images/logos/equinix.png" alt="Equinix" width="177" height="85" loading="lazy" />
-          <dl>
-            <dt>Context</dt><dd>Global DCIM platform supporting operations across 240+ data centers.</dd>
-            <dt>Role</dt><dd>Senior Product Manager: led a 4-team product transformation and a 35-person global release train.</dd>
-            <dt>Impact</dt><dd>“Golden Configuration” MVP in production in <strong>4 months</strong>, AI-enabled product management with <strong>4x faster</strong> decisions, ~5-day hypothesis validation.</dd>
-          </dl>
-        </article>
-        <article class="case">
-          <img src="images/logos/ignite.png" alt="Ignite Procurement" width="207" height="65" loading="lazy" />
-          <dl>
-            <dt>Context</dt><dd>Two new SaaS product streams: Contract Management and eSourcing.</dd>
-            <dt>Role</dt><dd>Group Product Manager: built the product and engineering team from scratch and the Warsaw engineering hub.</dd>
-            <dt>Impact</dt><dd>MVPs in market in <strong>3 months</strong>, <strong>2x</strong> delivery speed, ~40% shorter contract processing, +12% user base.</dd>
-          </dl>
-        </article>
       </div>
     </div>
   </section>
 
-  <section class="section quote-section">
-    <div class="container quote-box">
-      <p class="quote">Technology should not create more process. It should create progress.</p>
-      <p>
-        My work connects product strategy, customer discovery, software delivery, data, infrastructure and security into one aligned execution engine.
-      </p>
-    </div>
-  </section>
-
-  <section id="faq" class="section faq-section">
-    <div class="container faq-container">
-      <p class="section-kicker">FAQ</p>
-      <h2>Working together</h2>
-      <details>
-        <summary>What is a fractional CPTO?</summary>
-        <p>A fractional (part-time) Chief Product &amp; Technology Officer gives you executive product and technology leadership without the cost of a full-time hire: strategy, team structure, operating model and delivery governance.</p>
-      </details>
-      <details>
-        <summary>Which companies do you work with?</summary>
-        <p>Startups, scale-ups and enterprises building SaaS or platform products that need clearer product direction, stronger product organizations or faster, more reliable delivery.</p>
-      </details>
-      <details>
-        <summary>How do we start?</summary>
-        <p>Start with a 30-minute intro call. We talk through your product challenge and agree whether an interim role, a fractional engagement or an advisory project fits best.</p>
-      </details>
-    </div>
-  </section>
-
-  <section id="contact" class="section contact-section">
-    <div class="container contact-container">
-      <div class="contact-intro">
-        <p class="section-kicker">Contact</p>
-        <h2>Let’s talk about your product challenge.</h2>
-        <p>
-          Whether you need a CPTO, CPO or CTO, product or technology strategy support, AI product direction or help transforming product and engineering teams — start with a conversation.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:contact@amstrongus.com?subject=Intro%20call%20-%20AmStrongus">Book a 30‑min intro call</a>
-          <a class="btn btn-outline" href="https://www.linkedin.com/in/danielszychowski/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 section-head">
+          <h2 id="faq-h" data-i18n="faq.h2">Questions before we start</h2>
+          <p class="muted" data-i18n="faq.p">Anything else, write to contact@amstrongus.com.</p>
+          <p><a class="link" href="https://www.linkedin.com/in/danielszychowski/" target="_blank" rel="noopener" data-i18n="faq.li">See the LinkedIn profile</a></p>
         </div>
-      </div>
-
-      <div class="contact-card">
-        <img src="images/logo-white.webp" alt="AmStrongus" width="96" height="40" loading="lazy" />
-        <p><strong>AmStrongus — Daniel Szychowski</strong></p>
-        <p>Skierniewice, Poland</p>
-        <p>VAT ID: PL8361653928</p>
-        <p>REGON: 367983969</p>
-        <a href="tel:+48508506586">+48 508 506 586</a>
-        <a href="mailto:contact@amstrongus.com">contact@amstrongus.com</a>
-        <a href="https://www.linkedin.com/in/danielszychowski/" target="_blank" rel="noopener">LinkedIn</a>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3 data-i18n="q1">What does a fractional CPTO do?</h3><p data-i18n="a1">A part-time Chief Product and Technology Officer: executive leadership of product and engineering without the cost of a full-time hire.</p></div>
+          <div class="faq__item"><h3 data-i18n="q2">Which companies hire a fractional CPTO?</h3><p data-i18n="a2">Startups, scale-ups and enterprises building software and platform products that need clearer direction, a stronger product organisation or faster delivery.</p></div>
+          <div class="faq__item"><h3 data-i18n="q3">What does the 30-minute intro call cover?</h3><p data-i18n="a3">We talk through your product challenge and agree whether an interim role, a fractional engagement or an advisory project fits best.</p></div>
+          <div class="faq__item"><h3 data-i18n="q4">Which cities and countries do you work in?</h3><p data-i18n="a4">From Skierniewice, Poland, with teams across Europe, remotely and on site when the work needs it.</p></div>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="footer">
-  <p>© 2026 AmStrongus. Designed for delivering IT better. · <button type="button" class="link-btn" id="cookie-settings">Cookie settings</button></p>
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h" data-i18n="close.h2">A 30-minute call about your product</h2>
+        <p data-i18n="close.p">We talk through the challenge and pick the format: interim, fractional or advisory. Write to contact@amstrongus.com.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:contact@amstrongus.com?subject=Intro%20call"><span data-i18n="cta">Book an intro call</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><img src="images/logo-am.png" alt="" width="45" height="22"><i class="nav__rule" aria-hidden="true"></i><span class="nav__name">AmStrongus</span></a>
+          <p class="footer__lede" data-i18n="foot.lede">Product and technology leadership, part-time or interim.</p>
+        </div>
+        <div class="span-2 footer__col"><h3 data-i18n="nav.services">Services</h3><ul><li><a href="#services" data-i18n="f.svc1">Fractional CPTO</a></li><li><a href="#services" data-i18n="svc.2">Product strategy</a></li><li><a href="#services" data-i18n="svc.4">AI product strategy</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-i18n="nav.cases">Cases</h3><ul><li><a href="#cases">Rydoo</a></li><li><a href="#cases">Equinix</a></li><li><a href="#cases">Ignite</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-i18n="nav.career">Career</h3><ul><li><a href="#career" data-i18n="f.roles">Roles</a></li><li><a href="#approach" data-i18n="st.label">How I work</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-i18n="f.contact">Contact</h3><ul><li><a href="#faq" data-i18n="nav.faq">Questions</a></li><li><a href="https://www.linkedin.com/in/danielszychowski/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 AmStrongus, Daniel Szychowski &nbsp; Skierniewice, <span data-i18n="f.pl">Poland</span></span>
+        <button type="button" class="link-btn" id="cookie-settings" data-i18n="ck.settings">Cookie settings</button>
+      </div>
+    </div>
+  </div>
 </footer>
 
-<div class="consent" id="consent" role="dialog" aria-live="polite" aria-label="Analytics consent" hidden>
-  <p>I use Mixpanel analytics, including session recording, to understand how visitors use this page. Is that OK?</p>
+<div class="consent" id="consent" role="dialog" aria-live="polite" aria-label="Analytics consent" data-i18n-aria="ck.label" hidden>
+  <p data-i18n="ck.text">I use Mixpanel analytics, including session recording, to understand how visitors use this page. Is that OK?</p>
   <div class="consent-actions">
-    <button type="button" class="btn btn-primary btn-sm" data-consent="granted">Accept</button>
-    <button type="button" class="btn btn-outline btn-sm" data-consent="denied">Decline</button>
+    <button type="button" class="btn btn--primary btn--sm" data-consent="granted" data-i18n="ck.yes">Accept</button>
+    <button type="button" class="btn btn--secondary btn--sm" data-consent="denied" data-i18n="ck.no">Decline</button>
   </div>
 </div>
 
-<script src="script.js?v=20261206d" defer></script>
+<script>
+{
+  const PL = {
+    "skip": "Przejdź do treści",
+    "nav.services": "Usługi", "nav.cases": "Wyniki", "nav.career": "Kariera", "nav.faq": "Pytania",
+    "cta": "Umów rozmowę wstępną",
+    "hero.kicker": "<span class=\"dot\" aria-hidden=\"true\"></span>Ponad 20 lat w produkcie i inżynierii",
+    "hero.h1": "Fractional CPTO, CPO i CTO",
+    "hero.lead": "Kierowanie produktem i inżynierią na część etatu lub interim: strategia, struktura zespołów i dowożenie. Daniel Szychowski doprowadził Rydoo do 78 mln € ARR i kierował zespołami 250+ osób.",
+    "hero.second": "Zobacz usługi",
+    "hero.alt": "Daniel Szychowski, portret",
+    "hero.now": "Teraz", "hero.since": "Od sierpnia 2026", "hero.role": "<strong>Head of Product</strong>, Szallas Group",
+    "svc.h2": "Sześć usług dla zespołów produktowych.", "svc.h2b": "Interim, na część etatu lub projektowo.",
+    "svc.1": "Fractional CPTO, CPO lub CTO", "svc.1p": "Przywództwo na poziomie zarządu bez etatu.",
+    "svc.2": "Strategia produktu", "svc.2p": "Kierunek, fokus portfela i metryki North Star.",
+    "svc.3": "Product discovery", "svc.3p": "Mapowanie szans, szybka walidacja i dual-track agile.",
+    "svc.4": "Strategia produktów AI", "svc.4p": "RAG, agentowe workflow i AI z uzasadnieniem biznesowym.",
+    "svc.5": "Zmiana modelu operacyjnego", "svc.5p": "Zespoły odpowiedzialne za wyniki, nie tylko za dowożenie.",
+    "svc.6": "Przyspieszenie dostarczania", "svc.6p": "Mniej zależności i szybsze wydania, ta sama jakość.",
+    "cases.h2": "Wyniki w czterech firmach.", "cases.h2b": "Każdy osiągnięty od strony produktu.",
+    "c1.h": "ARR do 78 mln € i 1 mln aktywnych użytkowników", "c1.p": "VP of Development, 2019–2022. Product-led growth, 10 mln € niższych kosztów rocznie oraz ISO 27001 i SOC 2 Type II przed sprzedażą firmy.",
+    "c2.h": "MVP na produkcji w 4 miesiące", "c2.p": "Senior Product Manager platformy DCIM dla 240+ centrów danych. Praca produktowa wspierana AI przyspieszyła decyzje 4x.",
+    "c3.h": "Dwa produkty SaaS na rynku w 3 miesiące", "c3.p": "Group Product Manager. Zbudował od zera zespół produktu i inżynierii oraz hub w Warszawie; tempo dostarczania wzrosło 2x.",
+    "c4.h": "Kieruje produktem Szallas Group na pięciu rynkach", "c4.p": "Head of Product od 2026: centralna organizacja produktowa dla Polski, Węgier, Rumunii, Czech i Chorwacji.",
+    "st.label": "Jak pracuję",
+    "st.text": "Technologia nie powinna tworzyć więcej procesów. Powinna tworzyć <strong>postęp</strong>: strategia, discovery, dowożenie, dane i bezpieczeństwo zaplanowane jako jedna praca.",
+    "car.h2": "Kariera od 2003 roku.", "car.h2b": "Od inżyniera oprogramowania do lidera produktu.",
+    "r1": "Head of Product, Szallas Group", "r1y": "2026 – dziś",
+    "r2": "Senior Product Manager, Equinix", "r3": "Group Product Manager, Ignite Procurement",
+    "r4": "VP of Development i członek zarządu, Rydoo", "r5": "Head of Software Engineering, Benefit Systems",
+    "r6": "IT Technology Platform Lead, The Coca-Cola Company", "r7": "Field IT Program Manager EMEA, Microsoft",
+    "r8": "Senior Software Engineer, Marketplanet", "r9": "I18n Software Engineer i lider zespołu, Symantec",
+    "r10": "Software Engineer, Network Technologies Polska",
+    "ggy1": "sie 2026 – dziś",
+    "gg.szallas": "Centralna organizacja produktowa platformy turystycznej z Europy Środkowo-Wschodniej, 5 rynków.",
+    "gg.equinix": "Platforma DCIM dla 240+ centrów danych, zarządzanie produktem wspierane przez AI.",
+    "gg.equinix.1": "Transformacja produktowa 4 zespołów i globalny release train 35 osób",
+    "gg.equinix.2": "MVP „Golden Configuration” na produkcji w 4 miesiące",
+    "gg.equinix.3": "Zarządzanie produktem z AI: 4x szybsze decyzje, walidacja hipotez w ~5 dni",
+    "gg.ignite": "Dwa nowe produkty SaaS, MVP w 3 miesiące, 2x szybsze dostarczanie.",
+    "gg.ignite.1": "Zespół produktu i inżynierii zbudowany od zera, plus hub inżynieryjny w Warszawie",
+    "gg.ignite.2": "~40% krótsze przetwarzanie umów, +12% użytkowników",
+    "gg.rydoo": "ARR do 78 mln €, product-led growth, 1 mln aktywnych użytkowników, wydzielenie i sprzedaż.",
+    "gg.rydoo.1": "10 mln € niższe roczne koszty, ~40% szybszy time-to-market",
+    "gg.rydoo.2": "Nowa strategia produktu enterprise",
+    "gg.rydoo.3": "Nowa struktura organizacji w Polsce, Belgii i Portugalii",
+    "gg.rydoo.4": "ISO 27001 i SOC 2 Type II",
+    "gg.benefit": "Multisport na 5 nowych rynkach i 1 mln użytkowników, ~95% mniej przestojów.",
+    "gg.cocacola": "Rozwój warszawskiego IT Center of Excellence o 50+ osób, ~10 mln € oszczędności.",
+    "gg.microsoft": "Dwa centra danych Azure (Amsterdam, Dublin) i 25+ lokalizacji w EMEA.",
+    "gg.marketplanet": "Systemy zakupowe dla firm, backend i frontend.",
+    "gg.symantec": "Kierował 5-osobowym zespołem inżynierów i18n przy globalnym oprogramowaniu bezpieczeństwa.",
+    "gg.ntp": "Pierwszy kod produkcyjny: projektowanie oprogramowania i rozwój produktu.",
+    "gg.legend": "Gałęzie kariery",
+    "faq.h2": "Pytania przed startem", "faq.p": "W innych sprawach napisz na contact@amstrongus.com.", "faq.li": "Zobacz profil na LinkedIn",
+    "q1": "Czym zajmuje się fractional CPTO?", "a1": "To Chief Product and Technology Officer na część etatu: przywództwo produktu i inżynierii bez kosztu zatrudnienia na pełen etat.",
+    "q2": "Które firmy zatrudniają fractional CPTO?", "a2": "Startupy, scale-upy i duże firmy, które budują oprogramowanie i produkty platformowe i potrzebują jaśniejszego kierunku, silniejszej organizacji produktowej albo szybszego dostarczania.",
+    "q3": "Co obejmuje 30-minutowa rozmowa wstępna?", "a3": "Omawiamy wyzwanie produktowe i ustalamy, czy najlepiej pasuje rola interim, współpraca fractional czy projekt doradczy.",
+    "q4": "W jakich miastach i krajach pracujesz?", "a4": "Ze Skierniewic, z zespołami w całej Europie: zdalnie i na miejscu, gdy wymaga tego praca.",
+    "close.h2": "30 minut rozmowy o Twoim produkcie", "close.p": "Omawiamy wyzwanie i wybieramy formę: interim, fractional lub doradztwo. Napisz na contact@amstrongus.com.",
+    "foot.lede": "Przywództwo produktu i technologii, na część etatu lub interim.",
+    "ck.settings": "Ustawienia cookies", "ck.label": "Zgoda na analitykę", "ck.yes": "Akceptuję", "ck.no": "Odrzucam",
+    "ck.text": "Używam analityki Mixpanel, w tym nagrywania sesji, żeby zrozumieć, jak odwiedzający korzystają z tej strony. Zgadzasz się?",
+    "f.svc1": "Fractional CPTO", "f.roles": "Role", "f.contact": "Kontakt", "f.pl": "Polska",
+    "dg.alt": "Twoja organizacja produktowa rozgałęzia się na strategię, discovery i dostarczanie, każde z dwoma zadaniami.", "dg.root": "Twoja organizacja", "dg.s": "Strategia", "dg.d": "Dostarczanie", "dg.s1": "Metryka North Star", "dg.s2": "Fokus portfela", "dg.v1": "Mapa szans", "dg.v2": "Walidacja w 5 dni", "dg.d2": "Architektura"
+  };
+  const meta = { pl: { title: "Daniel Szychowski – Fractional CPTO, CPO i CTO | AmStrongus", desc: "Daniel Szychowski kieruje produktem i inżynierią na część etatu lub interim: strategia, struktura zespołów i dowożenie, po 20+ latach w Rydoo, Equinix i Microsoft." } };
+  let lang = 'en';
+  try { lang = localStorage.getItem('amstrongus-lang') || lang; } catch (e) {}
+  if (location.hash === '#pl') lang = 'pl'; else if (location.hash === '#en') lang = 'en';
+  if (lang === 'pl') {
+    document.documentElement.lang = 'pl';
+    document.title = meta.pl.title;
+    document.querySelector('meta[name="description"]').content = meta.pl.desc;
+    for (const el of document.querySelectorAll('[data-i18n]')) { const v = PL[el.dataset.i18n]; if (typeof v === 'string') el.innerHTML = v; }
+    for (const el of document.querySelectorAll('[data-i18n-alt]')) { const v = PL[el.dataset.i18nAlt]; if (v) el.alt = v; }
+    for (const el of document.querySelectorAll('[data-i18n-aria]')) { const v = PL[el.dataset.i18nAria]; if (v) el.setAttribute('aria-label', v); }
+    document.querySelector('.lang').setAttribute('aria-label', 'Język');
+    const sk = document.querySelector('.skip-link'); if (sk) sk.textContent = PL.skip;
+  }
+  for (const b of document.querySelectorAll('.lang__btn')) {
+    b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+    b.addEventListener('click', () => {
+      if (b.dataset.lang === lang) return;
+      try { localStorage.setItem('amstrongus-lang', b.dataset.lang); } catch (e) {}
+      location.hash = b.dataset.lang;
+      location.reload();
+    });
+  }
+}
+</script>
+<script src="consent.js?v=20261210" defer></script>
+<script type="module" src="assets/system.js?v=20261210"></script>
+<script type="module" src="assets/motion/motion.js?v=20261210"></script>
+<script>
+// Career git graph: draw the branch lines between commit nodes (as on the live site).
+(function () {
+  const graph = document.getElementById("gitgraph");
+  if (!graph) return;
+  const svg = graph.querySelector(".gg-lines");
+  const NS = "http://www.w3.org/2000/svg";
+  const rows = [...graph.querySelectorAll(".gg-row")];
+  const byId = Object.fromEntries(rows.map(r => [r.dataset.id, r]));
+  function center(row) {
+    const node = row.querySelector(".gg-node");
+    let x = node.offsetLeft + node.offsetWidth / 2, y = node.offsetTop + node.offsetHeight / 2, el = row;
+    while (el && el !== graph) { x += el.offsetLeft; y += el.offsetTop; el = el.offsetParent; }
+    return { x, y };
+  }
+  function draw() {
+    svg.innerHTML = "";
+    rows.forEach(child => {
+      (child.dataset.parents || "").split(" ").filter(Boolean).forEach(pid => {
+        const parent = byId[pid];
+        if (!parent) return;
+        const a = center(parent), b = center(child);
+        const color = getComputedStyle(Number(child.dataset.lane) < Number(parent.dataset.lane) ? parent : child).getPropertyValue("--c");
+        let d;
+        if (Math.abs(a.x - b.x) < 1) d = `M${a.x} ${a.y} L${b.x} ${b.y}`;
+        else if (b.x > a.x) { const t = a.y - 34; d = `M${a.x} ${a.y} C${a.x} ${t + 10} ${b.x} ${a.y - 4} ${b.x} ${t} L${b.x} ${b.y}`; }
+        else { const t = b.y + 34; d = `M${a.x} ${a.y} L${a.x} ${t} C${a.x} ${b.y + 4} ${b.x} ${t - 10} ${b.x} ${b.y}`; }
+        const path = document.createElementNS(NS, "path");
+        path.setAttribute("d", d);
+        path.setAttribute("stroke", color.trim());
+        svg.appendChild(path);
+      });
+    });
+  }
+  draw();
+  new ResizeObserver(() => requestAnimationFrame(draw)).observe(graph);
+  if (document.fonts) document.fonts.ready.then(draw);
+  window.addEventListener("load", draw);
+})();
+</script>
+<script>
+// Services tree: connect each block to its parent from the blocks' real edges, so the lines meet them in any language and width.
+(function () {
+  const panel = document.querySelector('.panel.tree');
+  if (!panel) return;
+  const svg = panel.querySelector('.tree__lines');
+  const byId = {};
+  panel.querySelectorAll('.node[data-id]').forEach(n => { byId[n.dataset.id] = n; });
+  const box = n => ({ l: n.offsetLeft, r: n.offsetLeft + n.offsetWidth, y: n.offsetTop }); // the node is centred on its top by translateY(-50%)
+  function draw() {
+    let d = '';
+    panel.querySelectorAll('.node[data-parent]').forEach(c => {
+      const p = byId[c.dataset.parent]; if (!p) return;
+      const a = box(p), b = box(c), mx = (a.r + b.l) / 2;
+      d += `M${a.r} ${a.y} C${mx} ${a.y} ${mx} ${b.y} ${b.l} ${b.y} `;
+    });
+    svg.innerHTML = `<path d="${d.trim()}"/>`;
+  }
+  draw();
+  new ResizeObserver(draw).observe(panel);
+  if (document.fonts) document.fonts.ready.then(draw);
+  window.addEventListener('load', draw);
+})();
+</script>
 </body>
 </html>
