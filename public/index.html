@@ -164,6 +164,8 @@
   .case h3 { font: 600 var(--t-card)/1.25 var(--font-display); color: var(--ink); }
   .case__logo { height: 32px; width: auto; max-width: 160px; object-fit: contain; object-position: left; }
   .career .rows__name { display: flex; align-items: center; gap: var(--s-3); }
+  .career .rows__name { font-weight: 400; }
+  .career .rows__name strong { font-weight: 600; }
   .career .rows__name img { width: 32px; height: 32px; border-radius: 8px; flex: none; }
   .career__rows { margin-bottom: var(--s-8, 64px); }
   /* career as a git graph, light version on white (from the live site) */
@@ -414,18 +416,18 @@
       </div>
       <div class="grid career__rows">
         <ul class="rows span-6">
-        <li><span class="rows__name"><img src="images/logos/icon-szallas-group.png" alt="" width="32" height="32"><span data-i18n="r1">Head of Product, Szallas Group</span></span><span class="rows__value" data-i18n="r1y">2026 to today</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-equinix.png" alt="" width="32" height="32"><span data-i18n="r2">Senior Product Manager, Equinix</span></span><span class="rows__value">2024 – 2026</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-ignite.png" alt="" width="32" height="32"><span data-i18n="r3">Group Product Manager, Ignite Procurement</span></span><span class="rows__value">2022 – 2023</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-rydoo.png" alt="" width="32" height="32"><span data-i18n="r4">VP of Development and board member, Rydoo</span></span><span class="rows__value">2019 – 2022</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-benefit-systems.png" alt="" width="32" height="32"><span data-i18n="r5">Head of Software Engineering, Benefit Systems</span></span><span class="rows__value">2017 – 2019</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-szallas-group.png" alt="" width="32" height="32"><span data-i18n="r1"><strong>Head of Product</strong>, Szallas Group</span></span><span class="rows__value" data-i18n="r1y">2026 to today</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-equinix.png" alt="" width="32" height="32"><span data-i18n="r2"><strong>Senior Product Manager</strong>, Equinix</span></span><span class="rows__value">2024 – 2026</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-ignite.png" alt="" width="32" height="32"><span data-i18n="r3"><strong>Group Product Manager</strong>, Ignite Procurement</span></span><span class="rows__value">2022 – 2023</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-rydoo.png" alt="" width="32" height="32"><span data-i18n="r4"><strong>VP of Development and board member</strong>, Rydoo</span></span><span class="rows__value">2019 – 2022</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-benefit-systems.png" alt="" width="32" height="32"><span data-i18n="r5"><strong>Head of Software Engineering</strong>, Benefit Systems</span></span><span class="rows__value">2017 – 2019</span></li>
         </ul>
         <ul class="rows span-6">
-        <li><span class="rows__name"><img src="images/logos/icon-coca-cola.png" alt="" width="32" height="32"><span data-i18n="r6">IT Technology Platform Lead, The Coca-Cola Company</span></span><span class="rows__value">2015 – 2017</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-microsoft.png" alt="" width="32" height="32"><span data-i18n="r7">Field IT Program Manager EMEA, Microsoft</span></span><span class="rows__value">2009 – 2015</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-marketplanet.png" alt="" width="32" height="32"><span data-i18n="r8">Senior Software Engineer, Marketplanet</span></span><span class="rows__value">2007 – 2009</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-symantec.png" alt="" width="32" height="32"><span data-i18n="r9">I18n Software Engineer and team lead, Symantec</span></span><span class="rows__value">2005 – 2007</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-ntp.png" alt="" width="32" height="32"><span data-i18n="r10">Software Engineer, Network Technologies Polska</span></span><span class="rows__value">2003 – 2004</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-coca-cola.png" alt="" width="32" height="32"><span data-i18n="r6"><strong>IT Technology Platform Lead</strong>, The Coca-Cola Company</span></span><span class="rows__value">2015 – 2017</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-microsoft.png" alt="" width="32" height="32"><span data-i18n="r7"><strong>Field IT Program Manager EMEA</strong>, Microsoft</span></span><span class="rows__value">2009 – 2015</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-marketplanet.png" alt="" width="32" height="32"><span data-i18n="r8"><strong>Senior Software Engineer</strong>, Marketplanet</span></span><span class="rows__value">2007 – 2009</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-symantec.png" alt="" width="32" height="32"><span data-i18n="r9"><strong>I18n Software Engineer and team lead</strong>, Symantec</span></span><span class="rows__value">2005 – 2007</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-ntp.png" alt="" width="32" height="32"><span data-i18n="r10"><strong>Software Engineer</strong>, Network Technologies Polska</span></span><span class="rows__value">2003 – 2004</span></li>
         </ul>
       </div>
       <div class="gitgraph" id="gitgraph">
@@ -549,12 +551,12 @@
     "st.label": "Jak pracuję",
     "st.text": "Technologia nie powinna tworzyć więcej procesów. Powinna tworzyć <strong>postęp</strong>: strategia, discovery, dowożenie, dane i bezpieczeństwo zaplanowane jako jedna praca.",
     "car.h2": "Kariera od 2003 roku.", "car.h2b": "Od inżyniera oprogramowania do lidera produktu.",
-    "r1": "Head of Product, Szallas Group", "r1y": "2026 – dziś",
-    "r2": "Senior Product Manager, Equinix", "r3": "Group Product Manager, Ignite Procurement",
-    "r4": "VP of Development i członek zarządu, Rydoo", "r5": "Head of Software Engineering, Benefit Systems",
-    "r6": "IT Technology Platform Lead, The Coca-Cola Company", "r7": "Field IT Program Manager EMEA, Microsoft",
-    "r8": "Senior Software Engineer, Marketplanet", "r9": "I18n Software Engineer i lider zespołu, Symantec",
-    "r10": "Software Engineer, Network Technologies Polska",
+    "r1": "<strong>Head of Product</strong>, Szallas Group", "r1y": "2026 – dziś",
+    "r2": "<strong>Senior Product Manager</strong>, Equinix", "r3": "<strong>Group Product Manager</strong>, Ignite Procurement",
+    "r4": "<strong>VP of Development i członek zarządu</strong>, Rydoo", "r5": "<strong>Head of Software Engineering</strong>, Benefit Systems",
+    "r6": "<strong>IT Technology Platform Lead</strong>, The Coca-Cola Company", "r7": "<strong>Field IT Program Manager EMEA</strong>, Microsoft",
+    "r8": "<strong>Senior Software Engineer</strong>, Marketplanet", "r9": "<strong>I18n Software Engineer i lider zespołu</strong>, Symantec",
+    "r10": "<strong>Software Engineer</strong>, Network Technologies Polska",
     "ggy1": "sie 2026 – dziś",
     "gg.szallas": "Centralna organizacja produktowa platformy turystycznej z Europy Środkowo-Wschodniej, 5 rynków.",
     "gg.equinix": "Platforma DCIM dla 240+ centrów danych, zarządzanie produktem wspierane przez AI.",
