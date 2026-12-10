@@ -204,6 +204,12 @@
   .node--root { font-weight: 500; background: var(--accent); color: var(--accent-ink, #fff); border-color: var(--accent); }
   @media (max-width: 639px) { .node { font-size: 12px; padding: 5px 7px; } }
   @media (max-width: 639px) { #services .panel { height: 360px; } }
+  @media (max-width: 639px) {
+    .node { white-space: normal; }
+    .node--root { --x: 2% !important; max-width: 30%; }
+    .node--mid { --x: 35% !important; }
+    .node[data-parent]:not(.node--mid) { --x: 63% !important; max-width: 35%; }
+  }
   /* analytics consent banner and the footer's cookie settings link */
   .consent { position: fixed; z-index: 60; left: 16px; right: 16px; bottom: 16px; max-width: 420px; margin-left: auto; padding: 18px 20px; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: 0 12px 32px rgb(15 42 45 / .14); }
   .consent[hidden] { display: none; }
@@ -276,20 +282,17 @@
         </div>
         <div class="span-6 start-7">
           <div class="panel tree" role="img" aria-label="Your product organisation branches into strategy, discovery and delivery, each with two pieces of work." data-i18n-aria="dg.alt">
-            <svg class="tree__lines" viewBox="0 0 600 520" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M170 260 C 220 260, 220 130, 270 130 M170 260 H270 M170 260 C 220 260, 220 390, 270 390"/>
-              <path d="M400 130 C 430 130, 430 95, 460 95 M400 130 C 430 130, 430 165, 460 165 M400 260 C 430 260, 430 225, 460 225 M400 260 C 430 260, 430 295, 460 295 M400 390 C 430 390, 430 355, 460 355 M400 390 C 430 390, 430 425, 460 425"/>
-            </svg>
-            <span class="node node--root" style="--x:4%;--y:50%" data-i18n="dg.root">Your product org</span>
-            <span class="node node--mid" style="--x:45%;--y:25%" data-i18n="dg.s">Strategy</span>
-            <span class="node node--mid" style="--x:45%;--y:50%">Discovery</span>
-            <span class="node node--mid" style="--x:45%;--y:75%" data-i18n="dg.d">Delivery</span>
-            <span class="node" style="--x:77%;--y:18.3%" data-i18n="dg.s1">North Star metric</span>
-            <span class="node" style="--x:77%;--y:31.7%" data-i18n="dg.s2">Portfolio focus</span>
-            <span class="node" style="--x:77%;--y:43.3%" data-i18n="dg.v1">Opportunity map</span>
-            <span class="node" style="--x:77%;--y:56.7%" data-i18n="dg.v2">5-day validation</span>
-            <span class="node" style="--x:77%;--y:68.3%">Release train</span>
-            <span class="node" style="--x:77%;--y:81.7%" data-i18n="dg.d2">Architecture</span>
+            <svg class="tree__lines" aria-hidden="true"></svg>
+            <span class="node node--root" style="--x:4%;--y:50%" data-id="root" data-i18n="dg.root">Your product org</span>
+            <span class="node node--mid" style="--x:45%;--y:25%" data-id="s" data-parent="root" data-i18n="dg.s">Strategy</span>
+            <span class="node node--mid" style="--x:45%;--y:50%" data-id="v" data-parent="root">Discovery</span>
+            <span class="node node--mid" style="--x:45%;--y:75%" data-id="d" data-parent="root" data-i18n="dg.d">Delivery</span>
+            <span class="node" style="--x:77%;--y:18.3%" data-parent="s" data-i18n="dg.s1">North Star metric</span>
+            <span class="node" style="--x:77%;--y:31.7%" data-parent="s" data-i18n="dg.s2">Portfolio focus</span>
+            <span class="node" style="--x:77%;--y:43.3%" data-parent="v" data-i18n="dg.v1">Opportunity map</span>
+            <span class="node" style="--x:77%;--y:56.7%" data-parent="v" data-i18n="dg.v2">5-day validation</span>
+            <span class="node" style="--x:77%;--y:68.3%" data-parent="d">Release train</span>
+            <span class="node" style="--x:77%;--y:81.7%" data-parent="d" data-i18n="dg.d2">Architecture</span>
           </div>
         </div>
       </div>
@@ -566,6 +569,30 @@
   new ResizeObserver(() => requestAnimationFrame(draw)).observe(graph);
   if (document.fonts) document.fonts.ready.then(draw);
   window.addEventListener("load", draw);
+})();
+</script>
+<script>
+// Services tree: connect each block to its parent from the blocks' real edges, so the lines meet them in any language and width.
+(function () {
+  const panel = document.querySelector('.panel.tree');
+  if (!panel) return;
+  const svg = panel.querySelector('.tree__lines');
+  const byId = {};
+  panel.querySelectorAll('.node[data-id]').forEach(n => { byId[n.dataset.id] = n; });
+  const box = n => ({ l: n.offsetLeft, r: n.offsetLeft + n.offsetWidth, y: n.offsetTop }); // the node is centred on its top by translateY(-50%)
+  function draw() {
+    let d = '';
+    panel.querySelectorAll('.node[data-parent]').forEach(c => {
+      const p = byId[c.dataset.parent]; if (!p) return;
+      const a = box(p), b = box(c), mx = (a.r + b.l) / 2;
+      d += `M${a.r} ${a.y} C${mx} ${a.y} ${mx} ${b.y} ${b.l} ${b.y} `;
+    });
+    svg.innerHTML = `<path d="${d.trim()}"/>`;
+  }
+  draw();
+  new ResizeObserver(draw).observe(panel);
+  if (document.fonts) document.fonts.ready.then(draw);
+  window.addEventListener('load', draw);
 })();
 </script>
 </body>
