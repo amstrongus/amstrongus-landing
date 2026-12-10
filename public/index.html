@@ -140,17 +140,39 @@
   @media (max-width: 1023px) { .nav:not(.is-open) .nav__actions > .lang { display: flex; } }
   @media (max-width: 639px) { .nav:not(.is-open) .nav__actions > .btn--primary { display: none; } .lang__btn { width: 40px; } }
   .case { display: flex; flex-direction: column; gap: var(--s-4); padding-top: var(--s-5); border-top: 1px solid var(--line); }
-  .ly-float__title strong { font-weight: 600; }
-  .case h3 { font: 600 var(--t-card)/1.25 var(--font-display); color: var(--ink); }
+  .ly-float__title strong { font-weight: 600; color: var(--accent); }
+  /* own products: open columns that are links, kind label, name, one line, an arrow */
+  main > section#products { height: auto; min-height: 0; }
+  main > section#products > .wrap { height: auto; }
+  .products { row-gap: var(--s-6); }
+  .product { display: flex; flex-direction: column; gap: var(--s-2); padding: var(--s-5); border: 1px solid var(--line); border-radius: var(--r-md); color: var(--ink); text-decoration: none; transition: border-color .15s, background .15s; }
+  .product:hover { border-color: var(--accent); background: color-mix(in oklab, var(--accent) 4%, var(--bg)); }
+  .product__kind { font: 600 12px/1 var(--font-text); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  .product h3 { font: 500 var(--t-card, 22px)/1.25 var(--font-display); margin: 0; }
+  .product p { color: var(--muted); font-size: 15px; line-height: 1.5; flex: 1; }
+  .product__go { font-weight: 500; font-size: 14px; color: var(--accent); }
+  /* contact form in the closing: heading left, form right */
+  footer.closing { height: auto; min-height: 0; }
+  footer.closing > .wrap { height: auto; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; opacity: 0; }
+  .field--check .check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; line-height: 1.45; }
+  .field--check input { width: 18px; height: 18px; margin-top: 2px; flex: none; accent-color: var(--accent); }
+  @media (min-width: 1024px) {
+    .closing__cta.close--type { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--s-8, 64px); align-items: start; }
+  }
+  .contact-form .btn-row .btn { min-width: 200px; }
+  .case h3 { font: 500 var(--t-card)/1.25 var(--font-display); color: var(--accent); }
   .case__logo { height: 32px; width: auto; max-width: 160px; object-fit: contain; object-position: left; }
   .career .rows__name { display: flex; align-items: center; gap: var(--s-3); }
+  .career .rows__name { font-weight: 400; }
+  .career .rows__name strong { font-weight: 600; }
   .career .rows__name img { width: 32px; height: 32px; border-radius: 8px; flex: none; }
   .career__rows { margin-bottom: var(--s-8, 64px); }
   /* career as a git graph, light version on white (from the live site) */
   main > section#career { height: auto; min-height: 100svh; }
   /* the statement is one paragraph: the section takes its own height, not a whole screen */
   main > section#approach { height: auto; min-height: 0; padding: clamp(56px, 7vw, 96px) 0; background: #f4f8f8; }
-  main > section#cases { height: auto; min-height: 0; }
+  main > section#cases { height: auto; min-height: 0; padding: clamp(64px, 8vw, 112px) 0; background: #f4f8f8; }
   main > section#cases > .wrap { height: auto; }
   main > section#approach > .wrap { height: auto; }
   main > section#career > .wrap { height: auto; }
@@ -197,14 +219,14 @@
     .gg-desc, .gg-points { padding-left: 0; }
   }
   #services .grid { align-items: start; }
-  #services .panel { margin: 0; position: relative; height: 520px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--g-alt); overflow: hidden; }
+  #services .panel { margin: 0; position: relative; height: 600px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--g-alt); overflow: hidden; }
   .tree__lines { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--accent); stroke-width: 1.5; opacity: .55; vector-effect: non-scaling-stroke; }
   .tree__lines path { vector-effect: non-scaling-stroke; }
   .node { position: absolute; left: var(--x); top: var(--y); transform: translateY(-50%); padding: 8px 12px; font-size: 14px; line-height: 1.3; white-space: nowrap; background: var(--bg); border: 1px solid var(--line); border-radius: var(--r-sm); box-shadow: 0 1px 2px rgb(15 42 45 / .06); }
   .node--mid { font-weight: 500; border-color: color-mix(in oklab, var(--accent) 45%, var(--bg)); }
   .node--root { font-weight: 500; background: var(--accent); color: var(--accent-ink, #fff); border-color: var(--accent); }
   @media (max-width: 639px) { .node { font-size: 12px; padding: 5px 7px; } }
-  @media (max-width: 639px) { #services .panel { height: 360px; } }
+  @media (max-width: 639px) { #services .panel { height: 480px; } }
   @media (max-width: 639px) {
     .node { white-space: normal; }
     .node--root { --x: 2% !important; max-width: 30%; }
@@ -228,6 +250,7 @@
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="#services" data-i18n="nav.services">Services</a></div>
       <div class="nav__item"><a class="nav__link" href="#cases" data-i18n="nav.cases">Cases</a></div>
+      <div class="nav__item"><a class="nav__link" href="#products" data-i18n="nav.products">Products</a></div>
       <div class="nav__item"><a class="nav__link" href="#career" data-i18n="nav.career">Career</a></div>
       <div class="nav__item"><a class="nav__link" href="#faq" data-i18n="nav.faq">Questions</a></div>
     </nav>
@@ -240,7 +263,7 @@
           <svg viewBox="0 0 60 40" aria-hidden="true"><path d="M0 0h60v20H0z" fill="#fff"/><path d="M0 20h60v20H0z" fill="#DC143C"/></svg>
         </button>
       </div>
-      <a class="btn btn--primary" href="mailto:contact@amstrongus.com?subject=Intro%20call" data-i18n="cta">Book an intro call</a>
+      <a class="btn btn--primary" href="#contact" data-i18n="cta">Book an intro call</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -255,7 +278,7 @@
         <p class="hero__kicker" data-i18n="hero.kicker"><span class="dot" aria-hidden="true"></span>20+ years in product and engineering</p>
         <h1 id="hero-h" data-i18n="hero.h1">Fractional CPTO, CPO &amp; CTO</h1>
         <p class="hero__lead" data-i18n="hero.lead">Part-time or interim leadership of your product and engineering: strategy, team structure and delivery. Daniel Szychowski grew Rydoo to €78M ARR and has led 250+ people.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="mailto:contact@amstrongus.com?subject=Intro%20call"><span data-i18n="cta">Book an intro call</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#services" data-i18n="hero.second">See the services</a></div>
+        <div class="btn-row"><a class="btn btn--primary" href="#contact"><span data-i18n="cta">Book an intro call</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#services" data-i18n="hero.second">See the services</a></div>
       </div>
       <div class="hero__media span-6 start-7">
         <img src="images/daniel-2026.jpg" alt="Daniel Szychowski, portrait" data-i18n-alt="hero.alt" style="--ly-pos: 50% 30%" fetchpriority="high" width="800" height="800" data-source="client" data-subject="the consultant">
@@ -282,18 +305,21 @@
           </ul>
         </div>
         <div class="span-6 start-7">
-          <div class="panel tree" role="img" aria-label="Your product organisation branches into strategy, discovery and delivery, each with two pieces of work." data-i18n-aria="dg.alt">
+          <div class="panel tree" role="img" aria-label="Your product organisation branches into strategy, discovery, delivery and impact, each with two pieces of work." data-i18n-aria="dg.alt">
             <svg class="tree__lines" aria-hidden="true"></svg>
             <span class="node node--root" style="--x:4%;--y:50%" data-id="root" data-i18n="dg.root">Your product org</span>
-            <span class="node node--mid" style="--x:45%;--y:25%" data-id="s" data-parent="root" data-i18n="dg.s">Strategy</span>
-            <span class="node node--mid" style="--x:45%;--y:50%" data-id="v" data-parent="root">Discovery</span>
-            <span class="node node--mid" style="--x:45%;--y:75%" data-id="d" data-parent="root" data-i18n="dg.d">Delivery</span>
-            <span class="node" style="--x:77%;--y:18.3%" data-parent="s" data-i18n="dg.s1">North Star metric</span>
-            <span class="node" style="--x:77%;--y:31.7%" data-parent="s" data-i18n="dg.s2">Portfolio focus</span>
-            <span class="node" style="--x:77%;--y:43.3%" data-parent="v" data-i18n="dg.v1">Opportunity map</span>
-            <span class="node" style="--x:77%;--y:56.7%" data-parent="v" data-i18n="dg.v2">5-day validation</span>
-            <span class="node" style="--x:77%;--y:68.3%" data-parent="d">Release train</span>
-            <span class="node" style="--x:77%;--y:81.7%" data-parent="d" data-i18n="dg.d2">Architecture</span>
+            <span class="node node--mid" style="--x:45%;--y:20%" data-id="s" data-parent="root" data-i18n="dg.s">Strategy</span>
+            <span class="node node--mid" style="--x:45%;--y:40%" data-id="v" data-parent="root">Discovery</span>
+            <span class="node node--mid" style="--x:45%;--y:60%" data-id="d" data-parent="root" data-i18n="dg.d">Delivery</span>
+            <span class="node" style="--x:77%;--y:15%" data-parent="s" data-i18n="dg.s1">North Star metric</span>
+            <span class="node" style="--x:77%;--y:25%" data-parent="s" data-i18n="dg.s2">Portfolio focus</span>
+            <span class="node" style="--x:77%;--y:35%" data-parent="v" data-i18n="dg.v1">Opportunity map</span>
+            <span class="node" style="--x:77%;--y:45%" data-parent="v" data-i18n="dg.v2">5-day validation</span>
+            <span class="node" style="--x:77%;--y:55%" data-parent="d">Release train</span>
+            <span class="node" style="--x:77%;--y:65%" data-parent="d" data-i18n="dg.d2">Architecture</span>
+            <span class="node node--mid" style="--x:45%;--y:80%" data-id="i" data-parent="root" data-i18n="dg.i">Impact</span>
+            <span class="node" style="--x:77%;--y:75%" data-parent="i" data-i18n="dg.i1">Outcome metrics</span>
+            <span class="node" style="--x:77%;--y:85%" data-parent="i" data-i18n="dg.i2">ROI review</span>
           </div>
         </div>
       </div>
@@ -330,6 +356,52 @@
     </div>
   </section>
 
+  <section class="section" id="products" aria-labelledby="products-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="products-h"><span data-i18n="pr.h2">My own products.</span> <span class="muted" data-i18n="pr.h2b">Software and small games I build from idea to production.</span></h2>
+      </div>
+      <div class="grid products">
+        <a class="product span-4" href="https://www.regunaut.com/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Product">Product</span>
+          <h3>Regunaut</h3>
+          <p data-i18n="pr.regunaut">Regulatory affairs software for pharma teams: licences, renewals, variations and authority fees across the whole portfolio.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="product span-4" href="https://www.hiredar.app/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Product">Product</span>
+          <h3>Hiredar</h3>
+          <p data-i18n="pr.hiredar">A hiring radar: every night it reads career pages, the business register and public tenders, then scores the companies about to hire.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="product span-4" href="https://business-loop-manager-rho.vercel.app/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Product">Product</span>
+          <h3>BLM · Business Loop Manager</h3>
+          <p data-i18n="pr.blm">One place to run the business loops of several plants, with trends and AI scoring.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="product span-4" href="https://szukaj-cleo.vercel.app/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Game">Game</span>
+          <h3>Szukaj Cleo!</h3>
+          <p data-i18n="pr.cleo">Find Cleo, a golden retriever who hides around the neighbourhood, before the clock runs out.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="product span-4" href="https://hopki.vercel.app/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Game">Game</span>
+          <h3>Hopki</h3>
+          <p data-i18n="pr.hopki">A scooter game in a skatepark: tap to jump, hold to build speed.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="product span-4" href="https://mine-diamonds.vercel.app/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Game">Game</span>
+          <h3>Mine Diamonds</h3>
+          <p data-i18n="pr.mine">A browser game about digging for diamonds.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section statement" id="approach" data-moment="word-highlight" aria-label="How I work" data-i18n-aria="st.label">
     <div class="wrap">
       <p class="t-label" data-i18n="st.label">How I work</p>
@@ -344,18 +416,18 @@
       </div>
       <div class="grid career__rows">
         <ul class="rows span-6">
-        <li><span class="rows__name"><img src="images/logos/icon-szallas-group.png" alt="" width="32" height="32"><span data-i18n="r1">Head of Product, Szallas Group</span></span><span class="rows__value" data-i18n="r1y">2026 to today</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-equinix.png" alt="" width="32" height="32"><span data-i18n="r2">Senior Product Manager, Equinix</span></span><span class="rows__value">2024 – 2026</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-ignite.png" alt="" width="32" height="32"><span data-i18n="r3">Group Product Manager, Ignite Procurement</span></span><span class="rows__value">2022 – 2023</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-rydoo.png" alt="" width="32" height="32"><span data-i18n="r4">VP of Development and board member, Rydoo</span></span><span class="rows__value">2019 – 2022</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-benefit-systems.png" alt="" width="32" height="32"><span data-i18n="r5">Head of Software Engineering, Benefit Systems</span></span><span class="rows__value">2017 – 2019</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-szallas-group.png" alt="" width="32" height="32"><span data-i18n="r1"><strong>Head of Product</strong>, Szallas Group</span></span><span class="rows__value" data-i18n="r1y">2026 to today</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-equinix.png" alt="" width="32" height="32"><span data-i18n="r2"><strong>Senior Product Manager</strong>, Equinix</span></span><span class="rows__value">2024 – 2026</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-ignite.png" alt="" width="32" height="32"><span data-i18n="r3"><strong>Group Product Manager</strong>, Ignite Procurement</span></span><span class="rows__value">2022 – 2023</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-rydoo.png" alt="" width="32" height="32"><span data-i18n="r4"><strong>VP of Development and board member</strong>, Rydoo</span></span><span class="rows__value">2019 – 2022</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-benefit-systems.png" alt="" width="32" height="32"><span data-i18n="r5"><strong>Head of Software Engineering</strong>, Benefit Systems</span></span><span class="rows__value">2017 – 2019</span></li>
         </ul>
         <ul class="rows span-6">
-        <li><span class="rows__name"><img src="images/logos/icon-coca-cola.png" alt="" width="32" height="32"><span data-i18n="r6">IT Technology Platform Lead, The Coca-Cola Company</span></span><span class="rows__value">2015 – 2017</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-microsoft.png" alt="" width="32" height="32"><span data-i18n="r7">Field IT Program Manager EMEA, Microsoft</span></span><span class="rows__value">2009 – 2015</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-marketplanet.png" alt="" width="32" height="32"><span data-i18n="r8">Senior Software Engineer, Marketplanet</span></span><span class="rows__value">2007 – 2009</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-symantec.png" alt="" width="32" height="32"><span data-i18n="r9">I18n Software Engineer and team lead, Symantec</span></span><span class="rows__value">2005 – 2007</span></li>
-        <li><span class="rows__name"><img src="images/logos/icon-ntp.png" alt="" width="32" height="32"><span data-i18n="r10">Software Engineer, Network Technologies Polska</span></span><span class="rows__value">2003 – 2004</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-coca-cola.png" alt="" width="32" height="32"><span data-i18n="r6"><strong>IT Technology Platform Lead</strong>, The Coca-Cola Company</span></span><span class="rows__value">2015 – 2017</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-microsoft.png" alt="" width="32" height="32"><span data-i18n="r7"><strong>Field IT Program Manager EMEA</strong>, Microsoft</span></span><span class="rows__value">2009 – 2015</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-marketplanet.png" alt="" width="32" height="32"><span data-i18n="r8"><strong>Senior Software Engineer</strong>, Marketplanet</span></span><span class="rows__value">2007 – 2009</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-symantec.png" alt="" width="32" height="32"><span data-i18n="r9"><strong>I18n Software Engineer and team lead</strong>, Symantec</span></span><span class="rows__value">2005 – 2007</span></li>
+        <li><span class="rows__name"><img src="images/logos/icon-ntp.png" alt="" width="32" height="32"><span data-i18n="r10"><strong>Software Engineer</strong>, Network Technologies Polska</span></span><span class="rows__value">2003 – 2004</span></li>
         </ul>
       </div>
       <div class="gitgraph" id="gitgraph">
@@ -409,7 +481,21 @@
         <h2 id="close-h" data-i18n="close.h2">A 30-minute call about your product</h2>
         <p data-i18n="close.p">We talk through the challenge and pick the format: interim, fractional or advisory. Write to contact@amstrongus.com.</p>
       </div>
-      <a class="btn btn--primary btn--xl btn--wide" href="mailto:contact@amstrongus.com?subject=Intro%20call"><span data-i18n="cta">Book an intro call</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <form class="form contact-form" id="contact-form" method="POST" data-endpoint="/api/contact"
+        data-sending="Sending…" data-sent="Thank you. Your message is on its way and I will reply within two working days."
+        data-failed="Not sent: the connection failed. Your message is still here; try again or write to contact@amstrongus.com."
+        data-fix="{n} fields to fix.">
+        <input type="hidden" name="t" value="">
+        <input type="hidden" name="lang" value="en">
+        <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="field"><span data-i18n="cf.name">Name</span><input name="name" autocomplete="name" required data-error="Write your name." data-i18n-err="cf.name.err"></label>
+        <label class="field"><span data-i18n="cf.email">Email</span><input name="email" type="email" autocomplete="email" required data-error="Write an email address I can reply to." data-i18n-err="cf.email.err"></label>
+        <label class="field field--full"><span data-i18n="cf.company">Company (optional)</span><input name="company" autocomplete="organization"></label>
+        <label class="field field--full"><span data-i18n="cf.msg">What would you like to talk about?</span><textarea name="message" rows="5" required data-error="Write a few words about your product or challenge." data-i18n-err="cf.msg.err"></textarea></label>
+        <label class="field field--full field--check"><span class="check"><input type="checkbox" name="consent" required data-error="Tick this so I can reply to you." data-i18n-err="cf.consent.err"><span data-i18n="cf.consent">I agree that my details are used only to reply to this message.</span></span></label>
+        <div class="btn-row"><button class="btn btn--primary" type="submit"><span data-i18n="cf.send">Send message</span></button></div>
+        <p class="form__status" data-form-status></p>
+      </form>
     </div>
     <div class="closing__links">
       <div class="grid">
@@ -442,7 +528,7 @@
 {
   const PL = {
     "skip": "Przejdź do treści",
-    "nav.services": "Usługi", "nav.cases": "Wyniki", "nav.career": "Kariera", "nav.faq": "Pytania",
+    "nav.services": "Usługi", "nav.cases": "Wyniki", "nav.products": "Produkty", "nav.career": "Kariera", "nav.faq": "Pytania",
     "cta": "Umów rozmowę wstępną",
     "hero.kicker": "<span class=\"dot\" aria-hidden=\"true\"></span>Ponad 20 lat w produkcie i inżynierii",
     "hero.h1": "Fractional CPTO, CPO i CTO",
@@ -465,12 +551,12 @@
     "st.label": "Jak pracuję",
     "st.text": "Technologia nie powinna tworzyć więcej procesów. Powinna tworzyć <strong>postęp</strong>: strategia, discovery, dowożenie, dane i bezpieczeństwo zaplanowane jako jedna praca.",
     "car.h2": "Kariera od 2003 roku.", "car.h2b": "Od inżyniera oprogramowania do lidera produktu.",
-    "r1": "Head of Product, Szallas Group", "r1y": "2026 – dziś",
-    "r2": "Senior Product Manager, Equinix", "r3": "Group Product Manager, Ignite Procurement",
-    "r4": "VP of Development i członek zarządu, Rydoo", "r5": "Head of Software Engineering, Benefit Systems",
-    "r6": "IT Technology Platform Lead, The Coca-Cola Company", "r7": "Field IT Program Manager EMEA, Microsoft",
-    "r8": "Senior Software Engineer, Marketplanet", "r9": "I18n Software Engineer i lider zespołu, Symantec",
-    "r10": "Software Engineer, Network Technologies Polska",
+    "r1": "<strong>Head of Product</strong>, Szallas Group", "r1y": "2026 – dziś",
+    "r2": "<strong>Senior Product Manager</strong>, Equinix", "r3": "<strong>Group Product Manager</strong>, Ignite Procurement",
+    "r4": "<strong>VP of Development i członek zarządu</strong>, Rydoo", "r5": "<strong>Head of Software Engineering</strong>, Benefit Systems",
+    "r6": "<strong>IT Technology Platform Lead</strong>, The Coca-Cola Company", "r7": "<strong>Field IT Program Manager EMEA</strong>, Microsoft",
+    "r8": "<strong>Senior Software Engineer</strong>, Marketplanet", "r9": "<strong>I18n Software Engineer i lider zespołu</strong>, Symantec",
+    "r10": "<strong>Software Engineer</strong>, Network Technologies Polska",
     "ggy1": "sie 2026 – dziś",
     "gg.szallas": "Centralna organizacja produktowa platformy turystycznej z Europy Środkowo-Wschodniej, 5 rynków.",
     "gg.equinix": "Platforma DCIM dla 240+ centrów danych, zarządzanie produktem wspierane przez AI.",
@@ -501,8 +587,24 @@
     "foot.lede": "Przywództwo produktu i technologii, na część etatu lub interim.",
     "ck.settings": "Ustawienia cookies", "ck.label": "Zgoda na analitykę", "ck.yes": "Akceptuję", "ck.no": "Odrzucam",
     "ck.text": "Używam analityki Mixpanel, w tym nagrywania sesji, żeby zrozumieć, jak odwiedzający korzystają z tej strony. Zgadzasz się?",
+    "cf.name": "Imię i nazwisko", "cf.email": "Email", "cf.company": "Firma (opcjonalnie)", "cf.msg": "O czym chcesz porozmawiać?", "cf.send": "Wyślij wiadomość",
+    "cf.name.err": "Wpisz imię i nazwisko.", "cf.email.err": "Wpisz adres email, na który mogę odpowiedzieć.", "cf.msg.err": "Napisz kilka słów o produkcie lub wyzwaniu.",
+    "cf.sending": "Wysyłam…", "cf.sent": "Dziękuję. Wiadomość jest w drodze, odpowiem w ciągu dwóch dni roboczych.",
+    "cf.failed": "Nie wysłano: błąd połączenia. Wiadomość nadal tu jest; spróbuj ponownie lub napisz na contact@amstrongus.com.", "cf.fix": "Pola do poprawienia: {n}.",
+    "cf.consent": "Zgadzam się, żeby moje dane posłużyły wyłącznie do odpowiedzi na tę wiadomość.", "cf.consent.err": "Zaznacz, żebym mógł Ci odpowiedzieć.",
+    "pr.h2": "Własne produkty.",
+    "pr.h2b": "Oprogramowanie i małe gry, które buduję od pomysłu do produkcji.",
+    "pr.Product": "Produkt",
+    "pr.Game": "Gra",
+    "pr.visit": "Otwórz",
+    "pr.regunaut": "Oprogramowanie regulatory affairs dla zespołów farmaceutycznych: licencje, odnowienia, zmiany i opłaty urzędowe w całym portfelu.",
+    "pr.hiredar": "Radar rekrutacyjny: co noc czyta strony kariery, rejestr firm i przetargi publiczne, a potem ocenia firmy, które zaraz będą zatrudniać.",
+    "pr.blm": "Jedno miejsce do prowadzenia pętli biznesowych kilku zakładów, z trendami i scoringiem AI.",
+    "pr.cleo": "Znajdź Cleo, golden retrievera, który chowa się na Osiedlu Miła, zanim skończy się czas.",
+    "pr.hopki": "Gra na hulajnodze w skateparku: stuknij, żeby skoczyć, przytrzymaj, żeby się rozpędzić.",
+    "pr.mine": "Gra w przeglądarce o kopaniu diamentów.",
     "f.svc1": "Fractional CPTO", "f.roles": "Role", "f.contact": "Kontakt", "f.pl": "Polska",
-    "dg.alt": "Twoja organizacja produktowa rozgałęzia się na strategię, discovery i dostarczanie, każde z dwoma zadaniami.", "dg.root": "Twoja organizacja", "dg.s": "Strategia", "dg.d": "Dostarczanie", "dg.s1": "Metryka North Star", "dg.s2": "Fokus portfela", "dg.v1": "Mapa szans", "dg.v2": "Walidacja w 5 dni", "dg.d2": "Architektura"
+    "dg.alt": "Twoja organizacja produktowa rozgałęzia się na strategię, discovery, dostarczanie i wpływ, każde z dwoma zadaniami.", "dg.i": "Wpływ", "dg.i1": "Metryki wyników", "dg.i2": "Przegląd ROI", "dg.root": "Twoja organizacja", "dg.s": "Strategia", "dg.d": "Dostarczanie", "dg.s1": "Metryka North Star", "dg.s2": "Fokus portfela", "dg.v1": "Mapa szans", "dg.v2": "Walidacja w 5 dni", "dg.d2": "Architektura"
   };
   const meta = { pl: { title: "Daniel Szychowski – Fractional CPTO, CPO i CTO | AmStrongus", desc: "Daniel Szychowski kieruje produktem i inżynierią na część etatu lub interim: strategia, struktura zespołów i dowożenie, po 20+ latach w Rydoo, Equinix i Microsoft." } };
   let lang = 'en';
@@ -517,6 +619,10 @@
     for (const el of document.querySelectorAll('[data-i18n-aria]')) { const v = PL[el.dataset.i18nAria]; if (v) el.setAttribute('aria-label', v); }
     document.querySelector('.lang').setAttribute('aria-label', 'Język');
     const sk = document.querySelector('.skip-link'); if (sk) sk.textContent = PL.skip;
+    for (const el of document.querySelectorAll('[data-i18n-err]')) { const v = PL[el.dataset.i18nErr]; if (v) el.dataset.error = v; }
+    const cf = document.getElementById('contact-form');
+    if (cf && cf.elements.lang) cf.elements.lang.value = 'pl';
+    if (cf) { cf.dataset.sending = PL['cf.sending']; cf.dataset.sent = PL['cf.sent']; cf.dataset.failed = PL['cf.failed']; cf.dataset.fix = PL['cf.fix']; }
   }
   for (const b of document.querySelectorAll('.lang__btn')) {
     b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
@@ -532,6 +638,10 @@
 <script src="consent.js?v=20261210" defer></script>
 <script type="module" src="assets/system.js?v=20261210"></script>
 <script type="module" src="assets/motion/motion.js?v=20261210"></script>
+<script>
+// contact form: when the page loaded (a form sent faster than a person can fill it is dropped by the worker)
+{ const cf = document.getElementById("contact-form"); if (cf) cf.elements.t.value = String(Date.now()); }
+</script>
 <script>
 // Career git graph: draw the branch lines between commit nodes (as on the live site).
 (function () {
