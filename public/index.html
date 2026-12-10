@@ -141,6 +141,16 @@
   @media (max-width: 639px) { .nav:not(.is-open) .nav__actions > .btn--primary { display: none; } .lang__btn { width: 40px; } }
   .case { display: flex; flex-direction: column; gap: var(--s-4); padding-top: var(--s-5); border-top: 1px solid var(--line); }
   .ly-float__title strong { font-weight: 600; }
+  /* own products: open columns that are links, kind label, name, one line, an arrow */
+  main > section#products { height: auto; min-height: 0; }
+  main > section#products > .wrap { height: auto; }
+  .products { row-gap: var(--s-6); }
+  .product { display: flex; flex-direction: column; gap: var(--s-2); padding: var(--s-5); border: 1px solid var(--line); border-radius: var(--r-md); color: var(--ink); text-decoration: none; transition: border-color .15s, background .15s; }
+  .product:hover { border-color: var(--accent); background: color-mix(in oklab, var(--accent) 4%, var(--bg)); }
+  .product__kind { font: 600 12px/1 var(--font-text); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  .product h3 { font: 600 var(--t-card, 22px)/1.25 var(--font-display); margin: 0; }
+  .product p { color: var(--muted); font-size: 15px; line-height: 1.5; flex: 1; }
+  .product__go { font-weight: 500; font-size: 14px; color: var(--accent); }
   /* contact form in the closing: heading left, form right */
   footer.closing { height: auto; min-height: 0; }
   footer.closing > .wrap { height: auto; }
@@ -338,6 +348,52 @@
     </div>
   </section>
 
+  <section class="section" id="products" aria-labelledby="products-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="products-h"><span data-i18n="pr.h2">My own products.</span> <span class="muted" data-i18n="pr.h2b">Software and small games I build from idea to production.</span></h2>
+      </div>
+      <div class="grid products">
+        <a class="product span-4" href="https://www.regunaut.com/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Product">Product</span>
+          <h3>Regunaut</h3>
+          <p data-i18n="pr.regunaut">Regulatory affairs software for pharma teams: licences, renewals, variations and authority fees across the whole portfolio.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="product span-4" href="https://www.hiredar.app/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Product">Product</span>
+          <h3>Hiredar</h3>
+          <p data-i18n="pr.hiredar">A hiring radar: every night it reads career pages, the business register and public tenders, then scores the companies about to hire.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="product span-4" href="https://business-loop-manager-rho.vercel.app/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Product">Product</span>
+          <h3>BLM · Business Loop Manager</h3>
+          <p data-i18n="pr.blm">One place to run the business loops of several plants, with trends and AI scoring.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="product span-4" href="https://szukaj-cleo.vercel.app/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Game">Game</span>
+          <h3>Szukaj Cleo!</h3>
+          <p data-i18n="pr.cleo">Find Cleo, a golden retriever who hides around the neighbourhood, before the clock runs out.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="product span-4" href="https://hopki.vercel.app/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Game">Game</span>
+          <h3>Hopki</h3>
+          <p data-i18n="pr.hopki">A scooter game in a skatepark: tap to jump, hold to build speed.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="product span-4" href="https://mine-diamonds.vercel.app/" target="_blank" rel="noopener">
+          <span class="product__kind" data-i18n="pr.Game">Game</span>
+          <h3>Mine Diamonds</h3>
+          <p data-i18n="pr.mine">A browser game about digging for diamonds.</p>
+          <span class="product__go"><span data-i18n="pr.visit">Open</span> <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section statement" id="approach" data-moment="word-highlight" aria-label="How I work" data-i18n-aria="st.label">
     <div class="wrap">
       <p class="t-label" data-i18n="st.label">How I work</p>
@@ -527,6 +583,17 @@
     "cf.name.err": "Wpisz imię i nazwisko.", "cf.email.err": "Wpisz adres email, na który mogę odpowiedzieć.", "cf.msg.err": "Napisz kilka słów o produkcie lub wyzwaniu.",
     "cf.sending": "Wysyłam…", "cf.sent": "Dziękuję. Wiadomość jest w drodze, odpowiem w ciągu dwóch dni roboczych.",
     "cf.failed": "Nie wysłano: błąd połączenia. Wiadomość nadal tu jest; spróbuj ponownie lub napisz na contact@amstrongus.com.", "cf.fix": "Pola do poprawienia: {n}.",
+    "pr.h2": "Własne produkty.",
+    "pr.h2b": "Oprogramowanie i małe gry, które buduję od pomysłu do produkcji.",
+    "pr.Product": "Produkt",
+    "pr.Game": "Gra",
+    "pr.visit": "Otwórz",
+    "pr.regunaut": "Oprogramowanie regulatory affairs dla zespołów farmaceutycznych: licencje, odnowienia, zmiany i opłaty urzędowe w całym portfelu.",
+    "pr.hiredar": "Radar rekrutacyjny: co noc czyta strony kariery, rejestr firm i przetargi publiczne, a potem ocenia firmy, które zaraz będą zatrudniać.",
+    "pr.blm": "Jedno miejsce do prowadzenia pętli biznesowych kilku zakładów, z trendami i scoringiem AI.",
+    "pr.cleo": "Znajdź Cleo, golden retrievera, który chowa się na Osiedlu Miła, zanim skończy się czas.",
+    "pr.hopki": "Gra na hulajnodze w skateparku: stuknij, żeby skoczyć, przytrzymaj, żeby się rozpędzić.",
+    "pr.mine": "Gra w przeglądarce o kopaniu diamentów.",
     "f.svc1": "Fractional CPTO", "f.roles": "Role", "f.contact": "Kontakt", "f.pl": "Polska",
     "dg.alt": "Twoja organizacja produktowa rozgałęzia się na strategię, discovery i dostarczanie, każde z dwoma zadaniami.", "dg.root": "Twoja organizacja", "dg.s": "Strategia", "dg.d": "Dostarczanie", "dg.s1": "Metryka North Star", "dg.s2": "Fokus portfela", "dg.v1": "Mapa szans", "dg.v2": "Walidacja w 5 dni", "dg.d2": "Architektura"
   };
