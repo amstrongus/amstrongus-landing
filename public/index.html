@@ -154,7 +154,9 @@
   /* contact form in the closing: heading left, form right */
   footer.closing { height: auto; min-height: 0; }
   footer.closing > .wrap { height: auto; }
-  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; opacity: 0; }
+  .field--check .check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; line-height: 1.45; }
+  .field--check input { width: 18px; height: 18px; margin-top: 2px; flex: none; accent-color: var(--accent); }
   @media (min-width: 1024px) {
     .closing__cta.close--type { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--s-8, 64px); align-items: start; }
   }
@@ -473,18 +475,18 @@
         <h2 id="close-h" data-i18n="close.h2">A 30-minute call about your product</h2>
         <p data-i18n="close.p">We talk through the challenge and pick the format: interim, fractional or advisory. Write to contact@amstrongus.com.</p>
       </div>
-      <form class="form contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" data-endpoint="https://api.web3forms.com/submit"
+      <form class="form contact-form" id="contact-form" method="POST" data-endpoint="/api/contact"
         data-sending="Sending…" data-sent="Thank you. Your message is on its way and I will reply within two working days."
         data-failed="Not sent: the connection failed. Your message is still here; try again or write to contact@amstrongus.com."
         data-fix="{n} fields to fix.">
-        <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY">
-        <input type="hidden" name="subject" value="New message from amstrongus.com">
-        <input type="hidden" name="from_name" value="amstrongus.com">
-        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="t" value="">
+        <input type="hidden" name="lang" value="en">
+        <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
         <label class="field"><span data-i18n="cf.name">Name</span><input name="name" autocomplete="name" required data-error="Write your name." data-i18n-err="cf.name.err"></label>
         <label class="field"><span data-i18n="cf.email">Email</span><input name="email" type="email" autocomplete="email" required data-error="Write an email address I can reply to." data-i18n-err="cf.email.err"></label>
         <label class="field field--full"><span data-i18n="cf.company">Company (optional)</span><input name="company" autocomplete="organization"></label>
         <label class="field field--full"><span data-i18n="cf.msg">What would you like to talk about?</span><textarea name="message" rows="5" required data-error="Write a few words about your product or challenge." data-i18n-err="cf.msg.err"></textarea></label>
+        <label class="field field--full field--check"><span class="check"><input type="checkbox" name="consent" required data-error="Tick this so I can reply to you." data-i18n-err="cf.consent.err"><span data-i18n="cf.consent">I agree that my details are used only to reply to this message.</span></span></label>
         <div class="btn-row"><button class="btn btn--primary" type="submit"><span data-i18n="cf.send">Send message</span></button></div>
         <p class="form__status" data-form-status></p>
       </form>
@@ -583,6 +585,7 @@
     "cf.name.err": "Wpisz imię i nazwisko.", "cf.email.err": "Wpisz adres email, na który mogę odpowiedzieć.", "cf.msg.err": "Napisz kilka słów o produkcie lub wyzwaniu.",
     "cf.sending": "Wysyłam…", "cf.sent": "Dziękuję. Wiadomość jest w drodze, odpowiem w ciągu dwóch dni roboczych.",
     "cf.failed": "Nie wysłano: błąd połączenia. Wiadomość nadal tu jest; spróbuj ponownie lub napisz na contact@amstrongus.com.", "cf.fix": "Pola do poprawienia: {n}.",
+    "cf.consent": "Zgadzam się, żeby moje dane posłużyły wyłącznie do odpowiedzi na tę wiadomość.", "cf.consent.err": "Zaznacz, żebym mógł Ci odpowiedzieć.",
     "pr.h2": "Własne produkty.",
     "pr.h2b": "Oprogramowanie i małe gry, które buduję od pomysłu do produkcji.",
     "pr.Product": "Produkt",
@@ -612,6 +615,7 @@
     const sk = document.querySelector('.skip-link'); if (sk) sk.textContent = PL.skip;
     for (const el of document.querySelectorAll('[data-i18n-err]')) { const v = PL[el.dataset.i18nErr]; if (v) el.dataset.error = v; }
     const cf = document.getElementById('contact-form');
+    if (cf && cf.elements.lang) cf.elements.lang.value = 'pl';
     if (cf) { cf.dataset.sending = PL['cf.sending']; cf.dataset.sent = PL['cf.sent']; cf.dataset.failed = PL['cf.failed']; cf.dataset.fix = PL['cf.fix']; }
   }
   for (const b of document.querySelectorAll('.lang__btn')) {
@@ -628,6 +632,10 @@
 <script src="consent.js?v=20261210" defer></script>
 <script type="module" src="assets/system.js?v=20261210"></script>
 <script type="module" src="assets/motion/motion.js?v=20261210"></script>
+<script>
+// contact form: when the page loaded (a form sent faster than a person can fill it is dropped by the worker)
+{ const cf = document.getElementById("contact-form"); if (cf) cf.elements.t.value = String(Date.now()); }
+</script>
 <script>
 // Career git graph: draw the branch lines between commit nodes (as on the live site).
 (function () {
