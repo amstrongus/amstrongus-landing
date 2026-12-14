@@ -168,6 +168,9 @@ body {
   font: 400 var(--t-body)/1.55 var(--font-text);
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: clip;
 }
+/* no blinking text caret on plain text (e.g. Chrome caret browsing, F7); form fields keep theirs */
+body { caret-color: transparent; }
+:is(input, textarea, select, [contenteditable]:not([contenteditable="false"])) { caret-color: auto; }
 img, svg, video, canvas { display: block; max-width: 100%; }
 /* hidden means hidden, also on an img the line above makes a block (a menu tab's photograph, a peek photograph) */
 [hidden] { display: none !important; }
